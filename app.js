@@ -275,6 +275,7 @@
   let segEnd = 0;
   let rafId = null;
   let repeatOn = false;
+  const reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 
   function setPlaying(on) {
     playing = on;
@@ -289,6 +290,19 @@
     document.querySelectorAll('.sentence').forEach((row) => {
       row.classList.toggle('is-active', Number(row.dataset.idx) === i);
     });
+  }
+
+  /* 전체 듣기 중 지금 읽는 문장이 화면 가운데 오도록 스크롤 (문장이 바뀔 때만) */
+  function scrollActiveIntoView(i) {
+    if (i < 0) return;
+    const row = el('sentenceList').querySelector('.sentence[data-idx="' + i + '"]');
+    if (!row) return;
+    const reduce = !!(reduceMotion && reduceMotion.matches);
+    try {
+      row.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+    } catch (e) {
+      row.scrollIntoView();
+    }
   }
 
   function tick() {
@@ -327,7 +341,9 @@
     const cue = currentSet.cues[i];
     segEnd = cue[1];
     if (rafId) cancelAnimationFrame(rafId);
+    const idxChanged = currentIdx !== i;
     markActive(i);
+    if (sequential && idxChanged) scrollActiveIntoView(i);
     audio.playbackRate = Number(state.speed) || 1;
     const start = () => {
       try { audio.currentTime = cue[0]; } catch (e) { /* metadata 전 */ }

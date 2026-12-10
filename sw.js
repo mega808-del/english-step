@@ -3,7 +3,7 @@
    - MP3 는 처음 재생할 때 그때그때 통째로 받아 캐시 (56MB 선다운로드 방지)
    - 캐시된 MP3 는 Range 요청에도 206 으로 잘라 응답해 탐색(문장 이동)이 된다
 */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data-' + VERSION;
 const MEDIA = 'media-' + VERSION;

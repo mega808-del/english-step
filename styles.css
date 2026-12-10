@@ -215,6 +215,9 @@ button, input { font-family: inherit; font-size: 1rem; color: inherit; }
   display: flex; align-items: flex-start; gap: .6rem;
   background: var(--card); border: 2px solid var(--line); border-radius: 14px; padding: .7rem .75rem;
   cursor: pointer;
+  /* 전체 듣기 자동 스크롤: 위 고정 상단바(약 65px)+여유, 아래 고정 버튼바(약 84px)+여유만큼 가리지 않게 */
+  scroll-margin-top: 140px;
+  scroll-margin-bottom: 120px;
 }
 .sentence.is-active { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .sentence .sn {
