@@ -40,6 +40,7 @@ RADIUS = 46
 TEXT = "매일영어"
 TEXT_SIZE = 72
 TEXT_BOTTOM = 392
+TEXT_STROKE = 1.1     # 살짝 더 굵게 (작은 크기 가독성)
 
 
 def sc(v):
@@ -121,7 +122,8 @@ def build(font_path=FONT_CANDIDATES[0]):
     tx = (C - (bbox[2] - bbox[0])) / 2 - bbox[0]
     ty = sc(TEXT_BOTTOM) - bbox[3]
     layer = Image.new("L", (C, C), 0)
-    ImageDraw.Draw(layer).text((tx, ty), TEXT, font=font, fill=255)
+    ImageDraw.Draw(layer).text((tx, ty), TEXT, font=font, fill=255,
+                               stroke_width=sc(TEXT_STROKE), stroke_fill=255)
     ts = layer.filter(ImageFilter.GaussianBlur(sc(7)))
     ts = ts.transform((C, C), Image.AFFINE, (1, 0, 0, 0, 1, sc(4)), resample=Image.BILINEAR)
     img = Image.composite(Image.new("RGB", (C, C), (10, 8, 44)), img,
