@@ -1,8 +1,9 @@
 /* 매일영어 연습 서비스 워커
    - 앱 껍데기 + 데이터(JSON)는 설치 시 캐시
-   - MP3 는 처음 재생할 때 그때그때 캐시 (52MB 선다운로드 방지)
+   - MP3 는 처음 재생할 때 그때그때 통째로 받아 캐시 (56MB 선다운로드 방지)
+   - 캐시된 MP3 는 Range 요청에도 206 으로 잘라 응답해 탐색(문장 이동)이 된다
 */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data-' + VERSION;
 const MEDIA = 'media-' + VERSION;
@@ -41,45 +42,85 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
+function rangedFrom(response, rangeHeader) {
+  return response.arrayBuffer().then((buf) => {
+    const size = buf.byteLength;
+    const m = /bytes=(\d*)-(\d*)/.exec(rangeHeader || '');
+    if (!m) {
+      return new Response(buf, {
+        headers: { 'Content-Type': 'audio/mpeg', 'Content-Length': String(size), 'Accept-Ranges': 'bytes' }
+      });
+    }
+    let start = m[1] ? parseInt(m[1], 10) : 0;
+    let end = m[2] ? parseInt(m[2], 10) : size - 1;
+    end = Math.min(end, size - 1);
+    if (start > end) start = end;
+    const chunk = buf.slice(start, end + 1);
+    return new Response(chunk, {
+      status: 206,
+      headers: {
+        'Content-Type': 'audio/mpeg',
+        'Content-Range': 'bytes ' + start + '-' + end + '/' + size,
+        'Content-Length': String(end - start + 1),
+        'Accept-Ranges': 'bytes'
+      }
+    });
+  });
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  const path = url.pathname;
 
-  if (/\.mp3$/i.test(url.pathname)) {
+  if (/\.mp3$/i.test(path)) {
     e.respondWith((async () => {
       const cache = await caches.open(MEDIA);
-      const hit = await cache.match(req, { ignoreSearch: true });
-      if (hit) return hit;
-      const res = await fetch(req);
-      if (res && res.ok) cache.put(req, res.clone());
-      return res;
+      let full = await cache.match(path);
+      if (!full) {
+        try {
+          const res = await fetch(url.href, { credentials: 'same-origin' });  // Range 없는 전체 요청
+          if (res && res.status === 200) {
+            await cache.put(path, res.clone());
+            full = res;
+          } else {
+            return res;
+          }
+        } catch (err) {
+          return Response.error();
+        }
+      }
+      const range = req.headers.get('Range');
+      return range ? rangedFrom(full, range) : full;
     })());
     return;
   }
 
-  if (/\/data\/level[1-4]\.json$/i.test(url.pathname)) {
+  if (/\/data\/level[1-4]\.json$/i.test(path)) {
     e.respondWith((async () => {
       const cache = await caches.open(DATA);
       const hit = await cache.match(req, { ignoreSearch: true });
       if (hit) return hit;
-      const res = await fetch(req);
-      if (res && res.ok) cache.put(req, res.clone());
-      return res;
+      try {
+        const res = await fetch(req);
+        if (res && res.ok) await cache.put(req, res.clone());
+        return res;
+      } catch (err) {
+        return Response.error();
+      }
     })());
     return;
   }
 
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
-      const cache = await caches.open(SHELL);
-      const hit = await cache.match('./index.html');
       try {
-        const res = await fetch(req);
-        return res;
+        return await fetch(req);
       } catch (err) {
-        return hit || caches.match('./index.html');
+        const shell = await caches.open(SHELL);
+        return (await shell.match('./index.html')) || Response.error();
       }
     })());
     return;
@@ -91,10 +132,10 @@ self.addEventListener('fetch', (e) => {
     if (hit) return hit;
     try {
       const res = await fetch(req);
-      if (res && res.ok && url.origin === location.origin) cache.put(req, res.clone());
+      if (res && res.ok) await cache.put(req, res.clone());
       return res;
     } catch (err) {
-      return hit || Response.error();
+      return Response.error();
     }
   })());
 });
