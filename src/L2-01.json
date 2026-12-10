@@ -1,0 +1,122 @@
+[
+{"theme":"은행에서","items":[
+{"en":"I'd like to open a bank account.","ko":"통장을 하나 만들고 싶어요.","pron":"아이드 라이크 투 오픈 어 뱅크 어카운트."},
+{"en":"What do I need to bring?","ko":"뭘 가져가야 하나요?","pron":"왓 두 아이 니드 투 브링?"},
+{"en":"Can I deposit some cash here?","ko":"여기서 현금 입금할 수 있어요?","pron":"캔 아이 디파짓 썸 캐시 히어?"},
+{"en":"I'd like to withdraw fifty dollars.","ko":"50달러만 찾고 싶어요.","pron":"아이드 라이크 투 위드드로 피프티 달러스."},
+{"en":"I lost my card yesterday.","ko":"어제 카드를 잃어버렸어요.","pron":"아이 로스트 마이 카드 예스터데이."},
+{"en":"How long does a new card take?","ko":"새 카드는 얼마나 걸려요?","pron":"하우 롱 더즈 어 뉴 카드 테이크?"},
+{"en":"Is there an ATM open at night?","ko":"밤에도 쓰는 ATM이 있어요?","pron":"이즈 데어 언 에이티엠 오픈 앳 나이트?"},
+{"en":"I think there's a mistake on my bill.","ko":"청구서에 잘못된 것 같아요.","pron":"아이 싱크 데어즈 어 미스테이크 온 마이 빌."},
+{"en":"Could you check my balance?","ko":"잔액 좀 확인해 주시겠어요?","pron":"쿠쥬 첵 마이 밸런스?"},
+{"en":"Thank you, this was a big help.","ko":"감사합니다, 큰 도움 됐어요.","pron":"땡큐, 디스 워즈 어 빅 헬프."}
+]},
+{"theme":"편의점에서","items":[
+{"en":"Do you have cold water?","ko":"찬 물 있어요?","pron":"두 유 해브 콜드 워터?"},
+{"en":"How much is this sandwich?","ko":"이 샌드위치 얼마예요?","pron":"하우 머치 이즈 디스 샌드위치?"},
+{"en":"Do you take cash only?","ko":"현금만 받아요?","pron":"두 유 테이크 캐시 온리?"},
+{"en":"I need a plastic bag, please.","ko":"봉투 하나 주세요.","pron":"아이 니드 어 플래스틱 백, 플리즈."},
+{"en":"Where can I find the batteries?","ko":"건전지는 어디 있어요?","pron":"웨어 캔 아이 파인드 더 배터리스?"},
+{"en":"Is there hot water for cup noodles?","ko":"컵라면 뜨거운 물 있어요?","pron":"이즈 데어 핫 워터 포 컵 누들스?"},
+{"en":"Give me one of each, please.","ko":"하나씩 주세요.","pron":"기브 미 원 오브 이치, 플리즈."},
+{"en":"Could you print the receipt for me?","ko":"영수증 뽑아 주실 수 있어요?","pron":"쿠쥬 프린트 더 리싯 포 미?"},
+{"en":"Do you have umbrellas for sale?","ko":"우산 팔아요?","pron":"두 유 해브 엄브렐라스 포 세일?"},
+{"en":"I'll come back later, thanks.","ko":"이따 다시 올게요, 고마워요.","pron":"아일 컴 백 레이터, 땡스."}
+]},
+{"theme":"마트 장보기","items":[
+{"en":"Excuse me, where is the milk?","ko":"저기요, 우유는 어디 있어요?","pron":"익스큐즈 미, 웨어 이즈 더 밀크?"},
+{"en":"Is this cheese on sale today?","ko":"이 치즈 오늘 할인해요?","pron":"이즈 디스 치즈 온 세일 투데이?"},
+{"en":"I only need a small bag.","ko":"작은 봉투 하나만 필요해요.","pron":"아이 온리 니드 어 스몰 백."},
+{"en":"These apples look fresh.","ko":"이 사과 신선해 보여요.","pron":"디즈 애플스 룩 프레시."},
+{"en":"Do you have anything cheaper?","ko":"더 싼 거 있어요?","pron":"두 유 해브 애니씽 치퍼?"},
+{"en":"Can I use my own bag?","ko":"제 가방 써도 되나요?","pron":"캔 아이 유즈 마이 온 백?"},
+{"en":"Where is the checkout line?","ko":"계산 줄은 어디예요?","pron":"웨어 이즈 더 체크아웃 라인?"},
+{"en":"I think the price tag is wrong.","ko":"가격표가 잘못된 것 같아요.","pron":"아이 싱크 더 프라이스 태그 이즈 롱."},
+{"en":"Could you help me carry this?","ko":"이거 옮기는 것 좀 도와주시겠어요?","pron":"쿠쥬 헬프 미 캐리 디스?"},
+{"en":"I'll grab a cart and come back.","ko":"카트 가져와서 다시 올게요.","pron":"아일 그랩 어 카트 앤드 컴 백."}
+]},
+{"theme":"카페에서 주문","items":[
+{"en":"I'd like a large iced latte, please.","ko":"큰 아이스 라떼 하나 주세요.","pron":"아이드 라이크 어 라지 아이스드 라떼, 플리즈."},
+{"en":"Do you have any decaf coffee?","ko":"디카페인 커피 있어요?","pron":"두 유 해브 애니 디캐프 커피?"},
+{"en":"Can I get it with less sugar?","ko":"설탕 적게 넣어 주시겠어요?","pron":"캔 아이 겟 잇 위드 레스 슈거?"},
+{"en":"I'll have that to go, please.","ko":"포장해 주세요.","pron":"아일 해브 댓 투 고, 플리즈."},
+{"en":"Could I get some extra napkins?","ko":"냅킨 좀 더 주시겠어요?","pron":"쿠드 아이 겟 썸 엑스트라 냅킨스?"},
+{"en":"Is this seat taken?","ko":"이 자리 비었어요?","pron":"이즈 디스 시트 테이큰?"},
+{"en":"The wifi password isn't working.","ko":"와이파이 비밀번호가 안 돼요.","pron":"더 와이파이 패스워드 이즌트 워킹."},
+{"en":"One more Americano, please.","ko":"아메리카노 하나 더 주세요.","pron":"원 모어 아메리카노, 플리즈."},
+{"en":"This drink is a little too hot.","ko":"이 음료가 조금 너무 뜨거워요.","pron":"디스 드링크 이즈 어 리틀 투 핫."},
+{"en":"Keep the change, thank you.","ko":"잔돈은 두세요, 고마워요.","pron":"킵 더 체인지, 땡큐."}
+]},
+{"theme":"식당 예약","items":[
+{"en":"I'd like to book a table for two.","ko":"두 명 자리 예약하고 싶어요.","pron":"아이드 라이크 투 북 어 테이블 포 투."},
+{"en":"Do you have a table at seven?","ko":"7시에 자리 있나요?","pron":"두 유 해브 어 테이블 앳 세븐?"},
+{"en":"We'd like a quiet corner, please.","ko":"조용한 구석 자리로 부탁해요.","pron":"위드 라이크 어 콰이엇 코너, 플리즈."},
+{"en":"Can we sit outside tonight?","ko":"오늘 밖에 앉을 수 있어요?","pron":"캔 위 싯 아웃사이드 투나잇?"},
+{"en":"I need to change my reservation.","ko":"예약을 바꾸고 싶어요.","pron":"아이 니드 투 체인지 마이 레저베이션."},
+{"en":"Sorry, we're running a bit late.","ko":"죄송한데 조금 늦어요.","pron":"쏘리, 위어 러닝 어 빗 레이트."},
+{"en":"We'll be three people, not four.","ko":"네 명이 아니라 세 명이에요.","pron":"윌 비 쓰리 피플, 낫 포."},
+{"en":"Is there a table available now?","ko":"지금 자리 있어요?","pron":"이즈 데어 어 테이블 어베일러블 나우?"},
+{"en":"Could we get the menu, please?","ko":"메뉴판 좀 주시겠어요?","pron":"쿠드 위 겟 더 메뉴, 플리즈?"},
+{"en":"We'll be there in ten minutes.","ko":"10분 안에 도착해요.","pron":"윌 비 데어 인 텐 미닛스."}
+]},
+{"theme":"택시 타기","items":[
+{"en":"Could you take me to this address?","ko":"이 주소로 가 주시겠어요?","pron":"쿠쥬 테이크 미 투 디스 어드레스?"},
+{"en":"How long will it take to get there?","ko":"거기까지 얼마나 걸려요?","pron":"하우 롱 윌 잇 테이크 투 겟 데어?"},
+{"en":"Please stop right here.","ko":"여기서 세워 주세요.","pron":"플리즈 스탑 라이트 히어."},
+{"en":"Can I pay by card in the car?","ko":"차에서 카드 결제 되나요?","pron":"캔 아이 페이 바이 카드 인 더 카?"},
+{"en":"Please take the fastest way.","ko":"가장 빠른 길로 가 주세요.","pron":"플리즈 테이크 더 패스티스트 웨이."},
+{"en":"I'm in a bit of a hurry.","ko":"제가 좀 급해요.","pron":"아임 인 어 빗 오브 어 허리."},
+{"en":"How much will the fare be?","ko":"요금이 얼마나 나올까요?","pron":"하우 머치 윌 더 페어 비?"},
+{"en":"Could you wait for me for five minutes?","ko":"5분만 기다려 주시겠어요?","pron":"쿠쥬 웨이트 포 미 포 파이브 미닛스?"},
+{"en":"We're moving very slowly today.","ko":"오늘 차가 거의 안 움직이네요.","pron":"위어 무빙 베리 슬로울리 투데이."},
+{"en":"Here's the fare, keep the change.","ko":"요금 여기요, 잔돈은 두세요.","pron":"히어즈 더 페어, 킵 더 체인지."}
+]},
+{"theme":"버스와 지하철","items":[
+{"en":"Which bus goes downtown?","ko":"시내로 가는 버스가 뭐예요?","pron":"위치 버스 고즈 다운타운?"},
+{"en":"How many stops until the station?","ko":"역까지 몇 정거장 남았어요?","pron":"하우 매니 스탑스 언틸 더 스테이션?"},
+{"en":"Does this train stop at City Hall?","ko":"이 열차 시청역에 서요?","pron":"더즈 디스 트레인 스탑 앳 시티 홀?"},
+{"en":"I think I got on the wrong line.","ko":"제가 잘못 탄 것 같아요.","pron":"아이 싱크 아이 갓 온 더 롱 라인."},
+{"en":"Where do I transfer to line two?","ko":"2호선은 어디서 갈아타요?","pron":"웨어 두 아이 트랜스퍼 투 라인 투?"},
+{"en":"When is the next train?","ko":"다음 열차는 언제예요?","pron":"웬 이즈 더 넥스트 트레인?"},
+{"en":"Is this seat for the elderly only?","ko":"이 자리 어르신 전용이에요?","pron":"이즈 디스 시트 포 디 엘더리 온리?"},
+{"en":"How much is a single ticket?","ko":"편도 표 얼마예요?","pron":"하우 머치 이즈 어 싱글 티켓?"},
+{"en":"The doors are about to close.","ko":"문이 곧 닫혀요.","pron":"더 도어스 아 어바웃 투 클로즈."},
+{"en":"I missed my stop, what should I do?","ko":"내릴 곳을 놓쳤는데 어떻게 하죠?","pron":"아이 미스트 마이 스탑, 왓 슈드 아이 두?"}
+]},
+{"theme":"길 묻기","items":[
+{"en":"Excuse me, how do I get to the park?","ko":"저기요, 공원에 어떻게 가요?","pron":"익스큐즈 미, 하우 두 아이 겟 투 더 파크?"},
+{"en":"Can I get there on foot?","ko":"걸어서 갈 수 있어요?","pron":"캔 아이 겟 데어 온 풋?"},
+{"en":"Should I walk or take a bus?","ko":"걸어갈까요, 버스 탈까요?","pron":"슈드 아이 워크 오어 테이크 어 버스?"},
+{"en":"Go straight and turn left at the bank.","ko":"쭉 가서 은행에서 왼쪽으로 도세요.","pron":"고 스트레이트 앤드 턴 레프트 앳 더 뱅크."},
+{"en":"It's across from the coffee shop.","ko":"커피숍 건너편에 있어요.","pron":"잇츠 어크로스 프롬 더 커피 샵."},
+{"en":"I'm looking for the post office.","ko":"우체국을 찾고 있어요.","pron":"아임 루킹 포 더 포스트 오피스."},
+{"en":"Is there a landmark I can look for?","ko":"찾을 만한 표지물이 있나요?","pron":"이즈 데어 어 랜드마크 아이 캔 룩 포?"},
+{"en":"Is there a shortcut through here?","ko":"이쪽으로 지름길 있어요?","pron":"이즈 데어 어 쇼트컷 쓰루 히어?"},
+{"en":"Am I going the right way?","ko":"제가 가는 방향이 맞아요?","pron":"엠 아이 고잉 더 라이트 웨이?"},
+{"en":"Thanks, that's very kind of you.","ko":"고마워요, 정말 친절하시네요.","pron":"땡스, 댓츠 베리 카인드 오브 유."}
+]},
+{"theme":"병원 접수","items":[
+{"en":"I'd like to see a doctor, please.","ko":"진찰을 좀 받고 싶어요.","pron":"아이드 라이크 투 씨 어 닥터, 플리즈."},
+{"en":"I made an appointment for three.","ko":"3시에 예약했어요.","pron":"아이 메이드 언 어포인트먼트 포 쓰리."},
+{"en":"I have a sore throat and a cough.","ko":"목이 아프고 기침이 나요.","pron":"아이 해브 어 소어 쓰로트 앤드 어 코프."},
+{"en":"It hurts when I move my arm.","ko":"팔을 움직이면 아파요.","pron":"잇 헐츠 웬 아이 무브 마이 암."},
+{"en":"I've had a headache for two days.","ko":"이틀째 두통이 있어요.","pron":"아이브 해드 어 헤데익 포 투 데이스."},
+{"en":"I'm allergic to aspirin.","ko":"아스피린 알레르기가 있어요.","pron":"아임 얼러직 투 애스프린."},
+{"en":"Do I need to come back tomorrow?","ko":"내일 다시 와야 하나요?","pron":"두 아이 니드 투 컴 백 투마로우?"},
+{"en":"How often should I take this medicine?","ko":"이 약은 얼마나 자주 먹어요?","pron":"하우 오픈 슈드 아이 테이크 디스 메디슨?"},
+{"en":"Is it covered by insurance?","ko":"보험으로 처리되나요?","pron":"이즈 잇 커버드 바이 인슈어런스?"},
+{"en":"Thank you, I feel a little better.","ko":"고맙습니다, 좀 나아진 것 같아요.","pron":"땡큐, 아이 필 어 리틀 베러."}
+]},
+{"theme":"약국에서","items":[
+{"en":"Do you have something for a cold?","ko":"감기약 있어요?","pron":"두 유 해브 썸씽 포 어 콜드?"},
+{"en":"I need painkillers for my back.","ko":"허리 아픈 데 먹는 약이 필요해요.","pron":"아이 니드 페인킬러스 포 마이 백."},
+{"en":"Is this safe for children?","ko":"이거 어린이에게 안전해요?","pron":"이즈 디스 세이프 포 칠드런?"},
+{"en":"How many should I take a day?","ko":"하루에 몇 알 먹어요?","pron":"하우 매니 슈드 아이 테이크 어 데이?"},
+{"en":"Should I take it after meals?","ko":"식사 후에 먹어야 하나요?","pron":"슈드 아이 테이크 잇 애프터 밀스?"},
+{"en":"This makes me sleepy, right?","ko":"이거 먹으면 졸리죠?","pron":"디스 메이크스 미 슬리피, 라이트?"},
+{"en":"Do you have the same thing in pills?","ko":"같은 거 알약으로 있어요?","pron":"두 유 해브 더 세임 씽 인 필스?"},
+{"en":"Can I use this without a prescription?","ko":"처방전 없이 써도 되나요?","pron":"캔 아이 유즈 디스 위드아웃 어 프리스크립션?"},
+{"en":"My skin reacts to some creams.","ko":"제 피부는 어떤 크림에 반응해요.","pron":"마이 스킨 리액츠 투 썸 크림스."},
+{"en":"I'll come back if it gets worse.","ko":"더 심해지면 다시 올게요.","pron":"아일 컴 백 이프 잇 겟츠 워스."}
+]}
+]

@@ -1,0 +1,122 @@
+[
+{"theme":"뉴스 이야기","items":[
+{"en":"Did you see the news this morning?","ko":"오늘 아침 뉴스 봤어요?","pron":"디쥬 씨 더 뉴스 디스 모닝?"},
+{"en":"The story has been everywhere today.","ko":"그 소식이 오늘 다들 이야기하고 있어요.","pron":"더 스토리 해즈 빈 에브리웨어 투데이."},
+{"en":"I try to check two sources before believing it.","ko":"믿기 전에 두 곳은 확인하려고 해요.","pron":"아이 트라이 투 첵 투 소시스 비포 빌리빙 잇."},
+{"en":"The details are still unclear.","ko":"세부 내용은 아직 불분명해요.","pron":"더 디테일스 아 스틸 언클리어."},
+{"en":"It affects a lot of people here.","ko":"여기 많은 사람에게 영향을 줘요.","pron":"잇 어펙츠 어 랏 오브 피플 히어."},
+{"en":"People reacted strongly to that.","ko":"사람들이 그 일에 강하게 반응했어요.","pron":"피플 리액티드 스트롱리 투 댓."},
+{"en":"I'd like to understand it better.","ko":"그걸 더 잘 이해하고 싶어요.","pron":"아이드 라이크 투 언더스탠드 잇 베터."},
+{"en":"There are two very different views on it.","ko":"그 일에 대해 아주 다른 두 관점이 있어요.","pron":"데어 아 투 베리 디퍼런트 뷰즈 온 잇."},
+{"en":"We'll know more tomorrow, probably.","ko":"아마 내일이면 더 알게 되겠죠.","pron":"윌 노 모어 투마로우, 프로배블리."},
+{"en":"Let's talk about it after the meeting.","ko":"회의 끝나고 그 이야기해요.","pron":"렛츠 토크 어바웃 잇 애프터 더 미팅."}
+]},
+{"theme":"기술 이야기","items":[
+{"en":"Technology changes faster than we adapt.","ko":"기술은 우리가 적응하는 것보다 빨리 변해요.","pron":"테크놀로지 체인지스 패스터 댄 위 어댑트."},
+{"en":"My phone does more than I need.","ko":"제 폰은 제가 필요한 것보다 많은 걸 해요.","pron":"마이 폰 더즈 모어 댄 아이 니드."},
+{"en":"It saves time, but it costs attention.","ko":"시간은 아끼지만 집중력은 잃어요.","pron":"잇 세이브스 타임, 벗 잇 코스트스 어텐션."},
+{"en":"I still prefer doing some things by hand.","ko":"저는 아직 몇 가지는 직접 하는 게 좋아요.","pron":"아이 스틸 프리퍼 두잉 썸 띵스 바이 핸드."},
+{"en":"New tools don't fix old problems.","ko":"새 도구가 오래된 문제를 해결하지는 않아요.","pron":"뉴 툴스 돈트 픽스 올드 프라블럼스."},
+{"en":"It's convenient, but a little impersonal.","ko":"편하지만 조금 사무적이에요.","pron":"잇츠 컨비니언트, 벗 어 리틀 임퍼스널."},
+{"en":"I worry about privacy sometimes.","ko":"가끔 개인정보가 걱정돼요.","pron":"아이 워리 어바웃 프라이버시 섬타임스."},
+{"en":"The interface is surprisingly simple.","ko":"인터페이스가 의외로 단순해요.","pron":"디 인터페이스 이즈 서프라이징리 심플."},
+{"en":"We'll get used to it sooner or later.","ko":"머지않아 익숙해지겠죠.","pron":"윌 겟 유즈드 투 잇 수너 오어 레이터."},
+{"en":"I'd rather know how it works first.","ko":"저는 먼저 어떻게 작동하는지 알고 싶어요.","pron":"아이드 래더 노 하우 잇 웍스 퍼스트."}
+]},
+{"theme":"AI 이야기","items":[
+{"en":"AI is changing how we work every day.","ko":"AI는 우리가 일하는 방식을 매일 바꾸고 있어요.","pron":"에이아이 이즈 체인징 하우 위 웍 에브리 데이."},
+{"en":"It helps with drafts, not decisions.","ko":"초안에는 도움이 되지만 결정에는 아니에요.","pron":"잇 헬프스 위드 드래프트스, 낫 디시전스."},
+{"en":"I use it for simple, repetitive tasks.","ko":"단순하고 반복적인 일에 써요.","pron":"아이 유즈 잇 포 심플, 리페티티브 태스크스."},
+{"en":"You still have to check the result.","ko":"결과는 여전히 확인해야 해요.","pron":"유 스틸 해브 투 첵 더 리절트."},
+{"en":"It's a tool, not a replacement.","ko":"도구이지 대체물은 아니에요.","pron":"잇츠 어 툴, 낫 어 리플레이스먼트."},
+{"en":"Some jobs will change, not disappear.","ko":"어떤 일은 사라지지 않고 바뀔 거예요.","pron":"썸 잡스 윌 체인지, 낫 디스어피어."},
+{"en":"I'm both excited and worried.","ko":"기대도 되고 걱정도 돼요.","pron":"아임 보쓰 익사이티드 앤드 워리드."},
+{"en":"People need to learn how to use it well.","ko":"사람들은 잘 쓰는 법을 배워야 해요.","pron":"피플 니드 투 런 하우 투 유즈 잇 웰."},
+{"en":"The important part is asking good questions.","ko":"중요한 건 좋은 질문을 하는 거예요.","pron":"디 임포턴트 파트 이즈 애스킹 굿 퀘스천스."},
+{"en":"Let's see how it develops in a year.","ko":"일 년 뒤 어떻게 발전하는지 봐요.","pron":"렛츠 씨 하우 잇 디벨롭스 인 어 이어."}
+]},
+{"theme":"환경 이야기","items":[
+{"en":"The weather has been strange this year.","ko":"올해 날씨가 이상해요.","pron":"더 웨더 해즈 빈 스트레인지 디스 이어."},
+{"en":"Small changes can add up across a city.","ko":"작은 변화가 도시 전체에서 쌓일 수 있어요.","pron":"스몰 체인지스 캔 애드 업 어크로스 어 시티."},
+{"en":"It's a global problem, not only local.","ko":"지역만의 문제가 아니라 세계적인 문제예요.","pron":"잇츠 어 글로벌 프라블럼, 낫 온리 로컬."},
+{"en":"We need both habits and rules.","ko":"습관과 규칙이 둘 다 필요해요.","pron":"위 니드 보쓰 해빗스 앤드 룰스."},
+{"en":"People change when it becomes easier.","ko":"더 쉬워지면 사람들은 바뀌어요.","pron":"피플 체인지 웬 잇 비컴스 이지어."},
+{"en":"Big changes are hard to keep.","ko":"큰 변화는 유지하기 어려워요.","pron":"빅 체인지스 아 하드 투 킵."},
+{"en":"The cost often hits ordinary people first.","ko":"비용은 대개 서민에게 먼저 닿아요.","pron":"더 코스트 오픈 히츠 오디너리 피플 퍼스트."},
+{"en":"There's no single perfect answer.","ko":"하나의 완벽한 답은 없어요.","pron":"데어즈 노 싱글 퍼펙트 앤서."},
+{"en":"I'd rather do something than nothing.","ko":"아무것도 안 하기보다 뭔가 하는 게 좋아요.","pron":"아이드 래더 두 썸씽 댄 낫씽."},
+{"en":"Let's keep the conversation open.","ko":"이야기를 계속 이어 가요.","pron":"렛츠 킵 더 컨버세이션 오픈."}
+]},
+{"theme":"교육 이야기","items":[
+{"en":"Education shaped who I am today.","ko":"교육이 지금의 저를 만들었어요.","pron":"에듀케이션 셰이프트 후 아이 엠 투데이."},
+{"en":"Tests don't measure everything.","ko":"시험이 모든 걸 재지는 못해요.","pron":"테스트스 돈트 메저 에브리씽."},
+{"en":"Curiosity matters more than grades.","ko":"성적보다 호기심이 더 중요해요.","pron":"큐리어서티 매터스 모어 댄 그레이즈."},
+{"en":"Learning a language changed my view.","ko":"언어를 배우면서 제 시각이 바뀌었어요.","pron":"러닝 어 랭귀지 체인지드 마이 뷰."},
+{"en":"Good teachers make a huge difference.","ko":"좋은 선생님은 정말 큰 차이를 만들어요.","pron":"굿 티처스 메이크 어 휴지 디퍼런스."},
+{"en":"Adults can learn, just more slowly.","ko":"어른도 배울 수 있어요, 다만 더 느릴 뿐이죠.","pron":"어덜츠 캔 런, 저스트 모어 슬로울리."},
+{"en":"Practice matters more than talent.","ko":"재능보다 연습이 더 중요해요.","pron":"프랙티스 매터스 모어 댄 탤런트."},
+{"en":"I learn best by doing it myself.","ko":"저는 직접 해 보는 게 제일 잘 배워져요.","pron":"아이 런 베스트 바이 두잉 잇 마이셀프."},
+{"en":"Mistakes are how we actually learn.","ko":"실수야말로 우리가 배우는 방식이에요.","pron":"미스테이크스 아 하우 위 액추얼리 런."},
+{"en":"It's never too late to start again.","ko":"다시 시작하기에 늦은 때는 없어요.","pron":"잇츠 네버 투 레이트 투 스타트 어게인."}
+]},
+{"theme":"일과 삶의 균형","items":[
+{"en":"I'm trying to protect my evenings.","ko":"저녁 시간은 지키려고 해요.","pron":"아임 트라잉 투 프로텍트 마이 이브닝스."},
+{"en":"Work can fill any space you give it.","ko":"일은 주는 만큼 다 채워요.","pron":"웍 캔 필 애니 스페이스 유 기브 잇."},
+{"en":"I need time that isn't productive.","ko":"생산적이지 않은 시간도 필요해요.","pron":"아이 니드 타임 댓 이즌트 프로덕티브."},
+{"en":"Rest makes me better at work.","ko":"쉬면 일도 더 잘돼요.","pron":"레스트 메이크스 미 베터 앳 웍."},
+{"en":"It's easy to say, hard to do.","ko":"말은 쉽고 하기는 어려워요.","pron":"잇츠 이지 투 세이, 하드 투 두."},
+{"en":"I stopped answering emails at night.","ko":"밤에는 메일 답장을 안 해요.","pron":"아이 스탑트 앤서링 이메일스 앳 나이트."},
+{"en":"Balance looks different for everyone.","ko":"균형은 사람마다 달라요.","pron":"밸런스 룩스 디퍼런트 포 에브리원."},
+{"en":"Some weeks are simply busier.","ko":"어떤 주는 그냥 더 바빠요.","pron":"썸 위크스 아 심플리 비지어."},
+{"en":"I'm learning to leave work at work.","ko":"일은 일터에 두는 법을 배우는 중이에요.","pron":"아임 러닝 투 리브 웍 앳 웍."},
+{"en":"It's a work in progress.","ko":"아직 진행 중인 일이에요.","pron":"잇츠 어 웍 인 프로그레스."}
+]},
+{"theme":"문화 차이","items":[
+{"en":"Every culture has its own rhythm.","ko":"문화마다 고유한 리듬이 있어요.","pron":"에브리 컬처 해즈 잇츠 온 리듬."},
+{"en":"Directness can feel rude to some.","ko":"직설적인 말이 무례하게 느껴질 수 있어요.","pron":"디렉트니스 캔 필 루드 투 썸."},
+{"en":"Small talk isn't small here.","ko":"여기서 가벼운 대화가 가볍지만은 않아요.","pron":"스몰 토크 이즌트 스몰 히어."},
+{"en":"We show respect in different ways.","ko":"존중을 표현하는 방식이 달라요.","pron":"위 쇼 리스펙트 인 디퍼런트 웨이스."},
+{"en":"I had to learn to say no politely.","ko":"정중하게 거절하는 법을 배워야 했어요.","pron":"아이 해드 투 런 투 세이 노 폴라이트리."},
+{"en":"It's neither better nor worse, just different.","ko":"더 좋거나 나쁜 게 아니라 그냥 달라요.","pron":"잇츠 니더 베터 노어 워스, 저스트 디퍼런트."},
+{"en":"Food is where culture shows fastest.","ko":"문화는 음식에서 가장 빨리 드러나요.","pron":"푸드 이즈 웨어 컬처 쇼스 패스티스트."},
+{"en":"I made a few mistakes at first.","ko":"처음엔 실수를 몇 번 했어요.","pron":"아이 메이드 어 퓨 미스테이크스 앳 퍼스트."},
+{"en":"Asking is better than assuming.","ko":"짐작하기보다 물어보는 게 나아요.","pron":"애스킹 이즈 베터 댄 어슈밍."},
+{"en":"Differences make life interesting.","ko":"차이 덕분에 삶이 흥미로워요.","pron":"디퍼런시스 메이크 라이프 인터레스팅."}
+]},
+{"theme":"한국 문화 소개","items":[
+{"en":"Korea has four very distinct seasons.","ko":"한국은 사계절이 뚜렷해요.","pron":"코리아 해즈 포 베리 디스팅트 시즌스."},
+{"en":"We take our shoes off at home.","ko":"한국에서는 집에서 신발을 벗어요.","pron":"위 테이크 아워 슈즈 오프 앳 홈."},
+{"en":"Meals are usually shared from the middle.","ko":"식사는 보통 가운데 접시를 같이 먹어요.","pron":"밀스 아 유주얼리 셰어드 프롬 더 미들."},
+{"en":"There's a word for respect for elders.","ko":"어른을 공경하는 말이 따로 있어요.","pron":"데어즈 어 워드 포 리스펙트 포 엘더스."},
+{"en":"People say Koreans are direct but warm.","ko":"한국 사람은 직설적이지만 따뜻하다고 해요.","pron":"피플 세이 코리안스 아 다이렉트 벗 웜."},
+{"en":"Serving food is a way to show care.","ko":"음식을 대접하는 게 마음을 표현하는 방식이에요.","pron":"서빙 푸드 이즈 어 웨이 투 쇼 케어."},
+{"en":"Public transport is fast and clean.","ko":"대중교통이 빠르고 깨끗해요.","pron":"퍼블릭 트랜스포트 이즈 패스트 앤드 클린."},
+{"en":"Things move quickly, so plan for it.","ko":"일이 빨리 움직이니 여유를 두세요.","pron":"띵스 무브 퀵리, 쏘 플랜 포 잇."},
+{"en":"It's a safe place to travel alone.","ko":"혼자 여행하기도 안전한 곳이에요.","pron":"잇츠 어 세이프 플레이스 투 트래블 얼론."},
+{"en":"I'd be happy to show you around.","ko":"제가 안내해 드리고 싶어요.","pron":"아이드 비 해피 투 쇼 유 어라운드."}
+]},
+{"theme":"여행지 추천","items":[
+{"en":"For quiet views, go to the east coast.","ko":"조용한 경치를 원하면 동해 쪽이 좋아요.","pron":"포 콰이엇 뷰즈, 고 투 디 이스트 코스트."},
+{"en":"The old town is best early in the morning.","ko":"옛 마을은 이른 아침이 제일 좋아요.","pron":"디 올드 타운 이즈 베스트 얼리 인 더 모닝."},
+{"en":"Autumn is the most beautiful season here.","ko":"이곳은 가을이 가장 아름다워요.","pron":"오텀 이즈 더 모스트 뷰티풀 시즌 히어."},
+{"en":"You can see it all in two days.","ko":"이틀이면 다 볼 수 있어요.","pron":"유 캔 씨 잇 올 인 투 데이스."},
+{"en":"Book early, weekends get crowded.","ko":"주말은 붐비니까 일찍 예약하세요.","pron":"북 얼리, 위켄즈 겟 크라우디드."},
+{"en":"There's a quiet trail behind the village.","ko":"마을 뒤에 조용한 길이 있어요.","pron":"데어즈 어 콰이엇 트레일 비하인드 더 빌리지."},
+{"en":"Bring good walking shoes with a soft sole.","ko":"편한 신발을 가져오세요.","pron":"브링 굿 워킹 슈즈 위드 어 소프트 솔."},
+{"en":"The food alone is worth the trip.","ko":"음식만으로도 갈 만한 곳이에요.","pron":"더 푸드 얼론 이즈 워스 더 트립."},
+{"en":"Two nights is plenty for that area.","ko":"그 지역은 이틀 밤이면 충분해요.","pron":"투 나이츠 이즈 플렌티 포 댓 에어리어."},
+{"en":"Let me know and I'll share a map.","ko":"말씀하시면 지도 보내 드릴게요.","pron":"렛 미 노 앤드 아일 셰어 어 맵."}
+]},
+{"theme":"음식 문화","items":[
+{"en":"Good food brings people together.","ko":"좋은 음식이 사람을 모아요.","pron":"굿 푸드 브링스 피플 투게더."},
+{"en":"I like food that is simple and fresh.","ko":"저는 단순하고 신선한 음식이 좋아요.","pron":"아이 라이크 푸드 댓 이즈 심플 앤드 프레시."},
+{"en":"Spiciness is a matter of training.","ko":"매운 것은 훈련의 문제예요.","pron":"스파이시니스 이즈 어 매터 오브 트레이닝."},
+{"en":"Every family has its own recipe.","ko":"집집마다 자기 레시피가 있어요.","pron":"에브리 패밀리 해즈 잇츠 온 레시피."},
+{"en":"Sharing dishes makes meals warmer.","ko":"음식을 나눠 먹으면 더 따뜻해져요.","pron":"셰어링 디시스 메이크 밀스 워머."},
+{"en":"We often ask about the ingredients.","ko":"재료가 뭔지 자주 물어봐요.","pron":"위 오픈 애스크 어바웃 디 인그리디언츠."},
+{"en":"The best meals are often unplanned.","ko":"최고의 식사는 계획에 없던 경우가 많아요.","pron":"더 베스트 밀스 아 오픈 언플랜드."},
+{"en":"Too much salt spoils the flavor.","ko":"소금이 많으면 맛이 다 망가져요.","pron":"투 멀치 솔트 스포일스 더 플레이버."},
+{"en":"I'd try anything once, if it's clean.","ko":"깨끗하다면 뭐든 한 번은 먹어 봐요.","pron":"아이드 트라이 애니씽 원스, 이프 잇츠 클린."},
+{"en":"Whoever cooks, we clean together.","ko":"누가 요리했든 같이 정리해요.","pron":"후에버 쿡스, 위 클린 투게더."}
+]}
+]

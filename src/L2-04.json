@@ -1,0 +1,122 @@
+[
+{"theme":"학교 상담","items":[
+{"en":"I'd like to talk about my child's grades.","ko":"아이 성적에 대해 상담하고 싶어요.","pron":"아이드 라이크 투 토크 어바웃 마이 차일즈 그레이즈."},
+{"en":"She's having trouble following the class.","ko":"아이가 수업을 따라가기 힘들어해요.","pron":"쉬즈 해빙 트러블 팔로잉 더 클래스."},
+{"en":"How can I help at home?","ko":"집에서 어떻게 도와주면 좋을까요?","pron":"하우 캔 아이 헬프 앳 홈?"},
+{"en":"Is there a parent meeting this month?","ko":"이번 달에 학부모 모임 있어요?","pron":"이즈 데어 어 페어런트 미팅 디스 먼스?"},
+{"en":"He really enjoys science class.","ko":"아이가 과학 수업을 정말 좋아해요.","pron":"히 리얼리 인조이스 사이언스 클래스."},
+{"en":"Could I see the test paper?","ko":"시험지를 볼 수 있을까요?","pron":"쿠드 아이 씨 더 테스트 페이퍼?"},
+{"en":"She needs to read more at home.","ko":"집에서 책을 더 많이 읽어야 해요.","pron":"쉬 니즈 투 리드 모어 앳 홈."},
+{"en":"What should we prepare for the trip?","ko":"수학여행 준비물은 뭐예요?","pron":"왓 슈드 위 프리페어 포 더 트립?"},
+{"en":"I'll talk with her this evening.","ko":"오늘 저녁에 아이와 이야기해 볼게요.","pron":"아일 토크 위드 허 디스 이브닝."},
+{"en":"Thank you for your patience.","ko":"기다려 주셔서 감사합니다.","pron":"땡큐 포 유어 페이션스."}
+]},
+{"theme":"학원 등록","items":[
+{"en":"I'd like to sign up for a class.","ko":"수업 하나 등록하고 싶어요.","pron":"아이드 라이크 투 사인 업 포 어 클래스."},
+{"en":"Are there evening classes?","ko":"저녁 수업 있어요?","pron":"아 디어 이브닝 클래스스?"},
+{"en":"How many students are in a class?","ko":"한 반에 학생이 몇 명이에요?","pron":"하우 매니 스튜던츠 아 인 어 클래스?"},
+{"en":"Is there a trial lesson?","ko":"체험 수업 있어요?","pron":"이즈 데어 어 트라이얼 레슨?"},
+{"en":"How long is each session?","ko":"수업 하나는 얼마나 길어요?","pron":"하우 롱 이즈 이치 세션?"},
+{"en":"What happens if I miss one?","ko":"한 번 빠지면 어떻게 돼요?","pron":"왓 해펀스 이프 아이 미스 원?"},
+{"en":"Can I pay monthly?","ko":"월 단위로 낼 수 있어요?","pron":"캔 아이 페이 먼슬리?"},
+{"en":"I'm a complete beginner.","ko":"저는 완전 초보예요.","pron":"아임 어 컴플리트 비기너."},
+{"en":"This time works well for me.","ko":"이 시간이 제게 맞아요.","pron":"디스 타임 웍스 웰 포 미."},
+{"en":"I'll start from next Monday.","ko":"다음 주 월요일부터 시작할게요.","pron":"아일 스타트 프롬 넥스트 먼데이."}
+]},
+{"theme":"도서관","items":[
+{"en":"I'd like to borrow these two books.","ko":"이 책 두 권 빌리고 싶어요.","pron":"아이드 라이크 투 보로우 디즈 투 북스."},
+{"en":"How long can I keep them?","ko":"얼마나 빌릴 수 있어요?","pron":"하우 롱 캔 아이 킵 댐?"},
+{"en":"Could I renew them online?","ko":"온라인으로 연장할 수 있어요?","pron":"쿠드 아이 리뉴 댐 온라인?"},
+{"en":"I'm looking for a quiet seat.","ko":"조용한 자리를 찾고 있어요.","pron":"아임 루킹 포 어 콰이엇 시트."},
+{"en":"Is there a study room I can book?","ko":"예약할 수 있는 열람실 있어요?","pron":"이즈 데어 어 스터디 룸 아이 캔 북?"},
+{"en":"The book I wanted is checked out.","ko":"찾던 책이 대출 중이에요.","pron":"더 북 아이 원티드 이즈 첵트 아웃."},
+{"en":"Could you help me find this title?","ko":"이 책 제목으로 찾아 주시겠어요?","pron":"쿠쥬 헬프 미 파인드 디스 타이틀?"},
+{"en":"I lost a book last month.","ko":"지난달에 책을 잃어버렸어요.","pron":"아이 로스트 어 북 래스트 먼스."},
+{"en":"Is the library open on weekends?","ko":"도서관 주말에 열어요?","pron":"이즈 더 라이브러리 오픈 온 위켄즈?"},
+{"en":"Thank you for the help with my membership.","ko":"회원 가입 도와주셔서 감사합니다.","pron":"땡큐 포 더 헬프 위드 마이 멤버십."}
+]},
+{"theme":"영화관","items":[
+{"en":"Two tickets for the seven o'clock show.","ko":"7시 영화 두 장 주세요.","pron":"투 티켓스 포 더 세븐 어클락 쇼."},
+{"en":"Which seats are still available?","ko":"남은 자리가 어디예요?","pron":"위치 시트스 아 스틸 어베일러블?"},
+{"en":"Is the movie in English with subtitles?","ko":"이 영화 영어에 자막 있어요?","pron":"이즈 더 무비 인 잉글리시 위드 서브타이틀스?"},
+{"en":"Could I get some popcorn?","ko":"팝콘 좀 주시겠어요?","pron":"쿠드 아이 겟 썸 팝콘?"},
+{"en":"Where do we pick up our tickets?","ko":"표는 어디서 받아요?","pron":"웨어 두 위 픽 업 아워 티켓스?"},
+{"en":"What time does it end?","ko":"몇 시에 끝나요?","pron":"왓 타임 더즈 잇 엔드?"},
+{"en":"Can I sit in this seat?","ko":"이 자리에 앉아도 되나요?","pron":"캔 아이 싯 인 디스 시트?"},
+{"en":"The screen in this theater is huge.","ko":"이 상영관 스크린 정말 크네요.","pron":"더 스크린 인 디스 시어터 이즈 휴지."},
+{"en":"Let's sit in the back row.","ko":"뒷줄에 앉아요.","pron":"렛츠 싯 인 더 백 로우."},
+{"en":"That movie was better than I thought.","ko":"그 영화 생각보다 좋았어요.","pron":"댓 무비 워즈 베터 댄 아이 쏘트."}
+]},
+{"theme":"헬스장","items":[
+{"en":"I'd like to join this gym.","ko":"이 헬스장에 등록하고 싶어요.","pron":"아이드 라이크 투 조인 디스 짐."},
+{"en":"How much is a month?","ko":"한 달에 얼마예요?","pron":"하우 머치 이즈 어 먼스?"},
+{"en":"Do you have a trainer program?","ko":"트레이너 프로그램 있어요?","pron":"두 유 해브 어 트레이너 프로그램?"},
+{"en":"Where is the locker room?","ko":"탈의실이 어디예요?","pron":"웨어 이즈 더 라커 룸?"},
+{"en":"Is there a free locker I can use?","ko":"무료로 쓸 수 있는 사물함 있어요?","pron":"이즈 데어 어 프리 라커 아이 캔 유즈?"},
+{"en":"I'm a little sore today.","ko":"오늘 근육이 조금 뻐근해요.","pron":"아임 어 리틀 소어 투데이."},
+{"en":"Could you show me a light workout?","ko":"가벼운 운동 좀 알려 주시겠어요?","pron":"쿠쥬 쇼 미 어 라이트 워크아웃?"},
+{"en":"I come here three times a week.","ko":"일주일에 세 번 와요.","pron":"아이 컴 히어 쓰리 타임스 어 위크."},
+{"en":"The towels are all out.","ko":"수건이 다 떨어졌어요.","pron":"더 타월스 아 올 아웃."},
+{"en":"Let's stretch before we start.","ko":"시작 전에 스트레칭해요.","pron":"렛츠 스트레치 비포 위 스타트."}
+]},
+{"theme":"수영장","items":[
+{"en":"Is the pool open in the morning?","ko":"수영장 아침에 열어요?","pron":"이즈 더 풀 오픈 인 더 모닝?"},
+{"en":"How deep is this side?","ko":"이쪽은 수심이 얼마예요?","pron":"하우 딥 이즈 디스 사이드?"},
+{"en":"I need a swimming cap.","ko":"수영모가 필요해요.","pron":"아이 니드 어 스위밍 캡."},
+{"en":"Can I take lessons here?","ko":"여기서 수업 들을 수 있어요?","pron":"캔 아이 테이크 레슨스 히어?"},
+{"en":"How many laps should I swim?","ko":"몇 바퀴 정도 수영해야 해요?","pron":"하우 매니 랩스 슈드 아이 스윔?"},
+{"en":"I'm not a strong swimmer.","ko":"저는 수영을 잘 못해요.","pron":"아임 낫 어 스트롱 스위머."},
+{"en":"Where do I leave my things?","ko":"소지품은 어디에 두면 되나요?","pron":"웨어 두 아이 리브 마이 띵스?"},
+{"en":"The water feels cold today.","ko":"오늘 물이 차갑게 느껴져요.","pron":"더 워터 필스 콜드 투데이."},
+{"en":"I'll rest here for a minute.","ko":"여기서 잠깐 쉴게요.","pron":"아일 레스트 히어 포 어 미닛."},
+{"en":"Take a shower before you swim.","ko":"수영 전에 샤워해요.","pron":"테이크 어 샤워 비포 유 스윔."}
+]},
+{"theme":"공원에서","items":[
+{"en":"Let's sit on that bench.","ko":"저 벤치에 앉아요.","pron":"렛츠 싯 온 댓 벤치."},
+{"en":"The flowers are beautiful this time of year.","ko":"이맘때 꽃이 예쁘네요.","pron":"더 플라워스 아 뷰티풀 디스 타임 오브 이어."},
+{"en":"Can we bring our dog here?","ko":"여기 개 데려와도 돼요?","pron":"캔 위 브링 아워 도그 히어?"},
+{"en":"Is there a drinking fountain nearby?","ko":"근처에 음수대 있어요?","pron":"이즈 데어 어 드링킹 파운틴 니어바이?"},
+{"en":"The path goes around the lake.","ko":"길이 호수를 한 바퀴 도는 거예요.","pron":"더 패스 고즈 어라운드 더 레이크."},
+{"en":"Let's sit for a moment.","ko":"잠깐 앉았다 가요.","pron":"렛츠 싯 포 어 모먼트."},
+{"en":"It's a great day for a picnic.","ko":"소풍 가기 좋은 날이에요.","pron":"잇츠 어 그레이트 데이 포 어 피크닉."},
+{"en":"Do you hear the birds?","ko":"새소리 들려요?","pron":"두 유 히어 더 버즈?"},
+{"en":"I'll take the trash with us.","ko":"쓰레기는 가지고 갈게요.","pron":"아일 테이크 더 트래시 위드 어스."},
+{"en":"Let's walk home while it's light.","ko":"밝을 때 집에 걸어가요.","pron":"렛츠 워크 홈 와일 잇츠 라이트."}
+]},
+{"theme":"캠핑","items":[
+{"en":"We need to set up the tent before dark.","ko":"어두워지기 전에 텐트를 쳐야 해요.","pron":"위 니드 투 셋 업 더 텐트 비포 다크."},
+{"en":"Do we have enough firewood?","ko":"장작 충분해요?","pron":"두 위 해브 이너프 파이어우드?"},
+{"en":"Where can we get water?","ko":"물은 어디서 받아요?","pron":"웨어 캔 위 겟 워터?"},
+{"en":"It's going to be cold tonight.","ko":"오늘 밤 추울 거예요.","pron":"잇츠 고잉 투 비 콜드 투나잇."},
+{"en":"Please keep the fire small.","ko":"불은 작게 유지해 주세요.","pron":"플리즈 킵 더 파이어 스몰."},
+{"en":"Do we need a permit here?","ko":"여기 허가가 필요해요?","pron":"두 위 니드 어 퍼밋 히어?"},
+{"en":"The stars are amazing tonight.","ko":"오늘 밤 별이 정말 멋져요.","pron":"더 스타스 아 어메이징 투나잇."},
+{"en":"Something is biting my legs.","ko":"뭔가 다리를 물고 있어요.","pron":"썸씽 이즈 바이팅 마이 레그스."},
+{"en":"Let's clean up before we leave.","ko":"떠나기 전에 정리해요.","pron":"렛츠 클린 업 비포 위 리브."},
+{"en":"I slept better than I expected.","ko":"생각보다 잘 잤어요.","pron":"아이 슬렙트 베터 댄 아이 익스펙티드."}
+]},
+{"theme":"바비큐 파티","items":[
+{"en":"Who's bringing the meat?","ko":"고기는 누가 가져와요?","pron":"후즈 브링잉 더 미트?"},
+{"en":"Could you light the grill?","ko":"불 좀 붙여 주시겠어요?","pron":"쿠쥬 라이트 더 그릴?"},
+{"en":"How long until it's ready?","ko":"다 되려면 얼마나 걸려요?","pron":"하우 롱 언틸 잇츠 레디?"},
+{"en":"I like mine medium, please.","ko":"저는 미디엄으로 주세요.","pron":"아이 라이크 마인 미디엄, 플리즈."},
+{"en":"Should I bring anything else?","ko":"뭘 더 가져갈까요?","pron":"슈드 아이 브링 애니씽 엘스?"},
+{"en":"There's plenty of salad left.","ko":"샐러드 많이 남았어요.","pron":"데어즈 플렌티 오브 샐러드 레프트."},
+{"en":"Do you want something to drink?","ko":"뭐 마실래요?","pron":"두 유 원트 썸씽 투 드링크?"},
+{"en":"It smells really good.","ko":"정말 맛있는 냄새가 나요.","pron":"잇 스멜스 리얼리 굿."},
+{"en":"Let's sit outside and eat.","ko":"밖에 앉아서 먹어요.","pron":"렛츠 싯 아웃사이드 앤드 잇."},
+{"en":"Thanks for having us tonight.","ko":"오늘 불러 주셔서 고마워요.","pron":"땡큐 포 해빙 어스 투나잇."}
+]},
+{"theme":"생일 파티","items":[
+{"en":"Happy birthday! I brought you a small gift.","ko":"생일 축하해! 작은 선물 가져왔어.","pron":"해피 버스데이! 아이 브로트 유 어 스몰 기프트."},
+{"en":"Make a wish and blow out the candles.","ko":"소원 빌고 촛불 끄세요.","pron":"메이크 어 위시 앤드 블로우 아웃 더 캔들스."},
+{"en":"How old are you now?","ko":"이제 몇 살이에요?","pron":"하우 올드 아 유 나우?"},
+{"en":"The cake looks amazing.","ko":"케이크 정말 멋지네요.","pron":"더 케이크 룩스 어메이징."},
+{"en":"Who made this cake?","ko":"이 케이크 누가 만들었어요?","pron":"후 메이드 디스 케이크?"},
+{"en":"Would you like a bigger piece?","ko":"더 큰 조각 드실래요?","pron":"우쥬 라이크 어 비거 피스?"},
+{"en":"Turn on the lights, it's cake time.","ko":"불 켜요, 케이크 먹을 시간이에요.","pron":"턴 온 더 라이트스, 잇츠 케이크 타임."},
+{"en":"We're so glad you came.","ko":"와 줘서 정말 기뻐요.","pron":"위어 쏘 글래드 유 케임."},
+{"en":"Thanks everyone, this was a lovely night.","ko":"다들 고마워요, 멋진 밤이었어요.","pron":"땡스 에브리원, 디스 워즈 어 러블리 나이트."},
+{"en":"Let's meet again next year.","ko":"내년에 또 만나요.","pron":"렛츠 미트 어게인 넥스트 이어."}
+]}
+]

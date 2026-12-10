@@ -1,0 +1,122 @@
+[
+{"theme":"소문 전하기","items":[
+{"en":"I heard through the grapevine that they're moving.","ko":"소문으로 들었는데 이사 간대요.","pron":"아이 허드 쓰루 더 그레이프바인 댓 데어 무빙."},
+{"en":"Apparently, the shop is closing.","ko":"듣기로는 그 가게가 문을 닫는다고 해요.","pron":"어패런틀리, 더 샵 이즈 클로징."},
+{"en":"Someone said the date changed.","ko":"누가 날짜가 바뀌었다고 하더라고요.","pron":"썸원 세드 더 데이트 체인지드."},
+{"en":"Don't quote me on that, though.","ko":"그래도 내 말이라고 하진 마세요.","pron":"돈트 콰이트 미 온 댓, 도."},
+{"en":"I'm not sure how reliable that is.","ko":"그게 얼마나 확실한지 모르겠어요.","pron":"아임 낫 슈어 하우 릴라이어블 댓 이즈."},
+{"en":"It's just a rumor for now.","ko":"지금은 그냥 소문일 뿐이에요.","pron":"잇츠 저스트 어 루머 포 나우."},
+{"en":"Let's wait for an official word.","ko":"공식 발표를 기다려 봐요.","pron":"렛츠 웨이트 포 언 오피셜 워드."},
+{"en":"I'd rather hear it from them directly.","ko":"그쪽에서 직접 듣는 게 낫겠어요.","pron":"아이드 래더 히어 잇 프롬 댐 다이렉트리."},
+{"en":"Please keep it to yourself.","ko":"이건 혼자만 알고 계세요.","pron":"플리즈 킵 잇 투 유어셀프."},
+{"en":"I don't want to spread it further.","ko":"더 퍼뜨리고 싶지는 않아요.","pron":"아이 돈트 원트 투 스프레드 잇 퍼더."}
+]},
+{"theme":"확신 정도","items":[
+{"en":"I'm absolutely certain about it.","ko":"그건 완전히 확실해요.","pron":"아임 앱솔루틀리 서튼 어바웃 잇."},
+{"en":"I'm fairly sure, but not positive.","ko":"꽤 확실하지만 단정은 못 해요.","pron":"아임 페얼리 슈어, 벗 낫 파지티브."},
+{"en":"It's highly likely to happen.","ko":"일어날 가능성이 아주 높아요.","pron":"잇츠 하이리 라이클리 투 해픈."},
+{"en":"I'd say it's fifty-fifty.","ko":"반반이라고 봐요.","pron":"아이드 세이 잇츠 피프티 피프티."},
+{"en":"There's little chance of that.","ko":"그럴 가능성은 거의 없어요.","pron":"데어즈 리틀 챈스 오브 댓."},
+{"en":"I can't say for sure yet.","ko":"아직 확실히 말씀드릴 수 없어요.","pron":"아이 캔트 세이 포 슈어 옛."},
+{"en":"As far as I know, it's still open.","ko":"제가 알기로는 아직 열어요.","pron":"애즈 파 애즈 아이 노, 잇츠 스틸 오픈."},
+{"en":"I'd bet on it, honestly.","ko":"솔직히 걸고 싶을 정도예요.","pron":"아이드 벳 온 잇, 어네슬리."},
+{"en":"Time will tell, I suppose.","ko":"시간이 알려 주겠죠.","pron":"타임 윌 텔, 아이 서포즈."},
+{"en":"Let's confirm before we act.","ko":"행동하기 전에 확인해요.","pron":"렛츠 컨펌 비포 위 액트."}
+]},
+{"theme":"우선순위 정하기","items":[
+{"en":"What's the most urgent right now?","ko":"지금 가장 급한 게 뭐예요?","pron":"왓츠 더 모스트 어전트 라이트 나우?"},
+{"en":"Let's put that at the top of the list.","ko":"그걸 목록 맨 위에 두죠.","pron":"렛츠 풋 댓 앳 더 탑 오브 더 리스트."},
+{"en":"We can't do everything this week.","ko":"이번 주에 다 할 수는 없어요.","pron":"위 캔트 두 에브리씽 디스 위크."},
+{"en":"This affects more people, so it's first.","ko":"더 많은 사람에게 영향이 가니 먼저예요.","pron":"디스 어펙츠 모어 피플, 쏘 잇츠 퍼스트."},
+{"en":"Let's postpone the less important one.","ko":"덜 중요한 건 미뤄요.","pron":"렛츠 포스트폰 더 레스 임포턴트 원."},
+{"en":"What can wait until next week?","ko":"다음 주로 미뤄도 되는 건 뭐예요?","pron":"왓 캔 웨이트 언틸 넥스트 위크?"},
+{"en":"I'll focus on this one first.","ko":"저는 이것부터 집중할게요.","pron":"아일 포커스 온 디스 원 퍼스트."},
+{"en":"Everything else can follow.","ko":"나머지는 그다음이면 돼요.","pron":"에브리씽 엘스 캔 팔로우."},
+{"en":"That's a fair order of priority.","ko":"타당한 우선순위예요.","pron":"댓츠 어 페어 오더 오브 프라이어리티."},
+{"en":"Let's revisit the list on Friday.","ko":"금요일에 목록을 다시 봐요.","pron":"렛츠 리비짓 더 리스트 온 프라이데이."}
+]},
+{"theme":"장단점 분석","items":[
+{"en":"Let's look at the trade-offs.","ko":"상충하는 부분을 살펴봐요.","pron":"렛츠 룩 앳 더 트레이드 오프스."},
+{"en":"The upside is the flexibility.","ko":"장점은 유연함이에요.","pron":"디 업사이드 이즈 더 플렉서빌리티."},
+{"en":"The downside is the extra cost.","ko":"단점은 추가 비용이에요.","pron":"더 다운사이드 이즈 디 엑스트라 코스트."},
+{"en":"Short term it's harder, long term easier.","ko":"단기적으로는 힘들고 장기적으로는 쉬워요.","pron":"쇼트 텀 잇츠 하더, 롱 텀 이지어."},
+{"en":"It depends on how you weigh risk.","ko":"위험을 어떻게 보느냐에 달렸어요.","pron":"잇 디펜즈 온 하우 유 웨이 리스크."},
+{"en":"On balance, it's still worth doing.","ko":"종합하면 그래도 할 만해요.","pron":"온 밸런스, 잇츠 스틸 워스 두잉."},
+{"en":"The risk is manageable, I think.","ko":"위험은 감당할 만하다고 봐요.","pron":"더 리스크 이즈 매니저블, 아이 싱크."},
+{"en":"One advantage is the time saved.","ko":"장점 하나는 시간이 줄어든다는 거예요.","pron":"원 어드밴티지 이즈 더 타임 세이브드."},
+{"en":"There are hidden costs as well.","ko":"숨은 비용도 있어요.","pron":"데어 아 히든 코스트스 애즈 웰."},
+{"en":"It's a reasonable trade.","ko":"합리적인 맞교환이에요.","pron":"잇츠 어 리저너블 트레이드."}
+]},
+{"theme":"해결책 제안","items":[
+{"en":"One option is to split the work.","ko":"한 가지 방법은 일을 나누는 거예요.","pron":"원 옵션 이즈 투 스플릿 더 웍."},
+{"en":"What if we started a week earlier?","ko":"일주일 먼저 시작하면 어떨까요?","pron":"왓 이프 위 스타티드 어 위크 얼리어?"},
+{"en":"We could try a smaller version first.","ko":"작은 버전으로 먼저 해 볼 수 있어요.","pron":"위 쿠드 트라이 어 스몰러 버전 퍼스트."},
+{"en":"That would solve the main problem.","ko":"그러면 핵심 문제가 해결될 거예요.","pron":"댓 우드 솔브 더 메인 프라블럼."},
+{"en":"Let's ask them to clarify first.","ko":"먼저 그쪽에 명확히 해 달라고 해요.","pron":"렛츠 애스크 댐 투 클레리파이 퍼스트."},
+{"en":"Here's a simple way to handle it.","ko":"이걸 처리하는 간단한 방법이 있어요.","pron":"히어즈 어 심플 웨이 투 핸들 잇."},
+{"en":"We need a temporary fix for now.","ko":"지금은 임시 해결책이 필요해요.","pron":"위 니드 어 템퍼러리 픽스 포 나우."},
+{"en":"That leaves us two choices.","ko":"그러면 두 가지 선택이 남아요.","pron":"댓 리브스 어스 투 초이시스."},
+{"en":"I think that's the cleanest solution.","ko":"그게 가장 깔끔한 해결책 같아요.","pron":"아이 싱크 댓츠 더 클리니스트 솔루션."},
+{"en":"Let's see if it works for a week.","ko":"일주일 해 보고 판단해요.","pron":"렛츠 씨 이프 잇 웍스 포 어 위크."}
+]},
+{"theme":"회의 마무리","items":[
+{"en":"Let's recap the decisions.","ko":"결정 사항을 정리해요.","pron":"렛츠 리캡 더 디시전스."},
+{"en":"I'll send the notes today.","ko":"회의록은 오늘 보낼게요.","pron":"아일 센드 더 노츠 투데이."},
+{"en":"We're aligned on the next step.","ko":"다음 단계는 의견이 맞았어요.","pron":"위어 어라인드 온 더 넥스트 스텝."},
+{"en":"Open items will be handled offline.","ko":"남은 안건은 따로 처리할게요.","pron":"오픈 아이템스 윌 비 핸들드 오프라인."},
+{"en":"Thanks for the clear discussion.","ko":"명확한 논의 감사했습니다.","pron":"땡큐 포 더 클리어 디스커션."},
+{"en":"The deadline stays the same.","ko":"마감은 그대로예요.","pron":"더 데드라인 스테이스 더 세임."},
+{"en":"Let's review progress next Monday.","ko":"다음 주 월요일에 진행 상황 봐요.","pron":"렛츠 리뷰 프로그레스 넥스트 먼데이."},
+{"en":"Does anyone have a last question?","ko":"마지막으로 질문 있으신 분?","pron":"더즈 애니원 해브 어 래스트 퀘스천?"},
+{"en":"Good work, everyone.","ko":"다들 수고하셨어요.","pron":"굿 웍, 에브리원."},
+{"en":"Let's finish a few minutes early.","ko":"몇 분 일찍 마무리해요.","pron":"렛츠 피니시 어 퓨 미닛스 얼리."}
+]},
+{"theme":"프레젠테이션 표현","items":[
+{"en":"Thank you all for being here today.","ko":"오늘 와 주셔서 감사합니다.","pron":"땡큐 올 포 비잉 히어 투데이."},
+{"en":"Today I'll cover three main points.","ko":"오늘은 세 가지를 말씀드리겠습니다.","pron":"투데이 아일 커버 쓰리 메인 포인츠."},
+{"en":"Let's start with the background.","ko":"배경부터 시작하겠습니다.","pron":"렛츠 스타트 위드 더 백그라운드."},
+{"en":"This chart shows a clear trend.","ko":"이 그래프는 확실한 추세를 보여 줍니다.","pron":"디스 차트 쇼스 어 클리어 트렌드."},
+{"en":"Let me move on to the next part.","ko":"다음 부분으로 넘어가겠습니다.","pron":"렛 미 무브 온 투 더 넥스트 파트."},
+{"en":"The key takeaway is simple.","ko":"핵심은 간단합니다.","pron":"더 키 테이크어웨이 이즈 심플."},
+{"en":"That brings me to my conclusion.","ko":"그래서 결론에 이르게 됩니다.","pron":"댓 브링스 미 투 마이 컨클루전."},
+{"en":"Thank you for listening today.","ko":"오늘 들어 주셔서 감사합니다.","pron":"땡큐 포 리스닝 투데이."},
+{"en":"I'm happy to answer any questions.","ko":"질문 있으시면 답변드리겠습니다.","pron":"아임 해피 투 앤서 애니 퀘스천스."},
+{"en":"I'll hand it over to my colleague.","ko":"동료에게 넘기겠습니다.","pron":"아일 핸드 잇 오버 투 마이 컬리그."}
+]},
+{"theme":"질문 받기","items":[
+{"en":"That's a good question, thank you.","ko":"좋은 질문입니다, 감사합니다.","pron":"댓츠 어 굿 퀘스천, 땡큐."},
+{"en":"I don't have the numbers in front of me.","ko":"숫자가 지금 제 앞에 없습니다.","pron":"아이 돈트 해브 더 넘버스 인 프론트 오브 미."},
+{"en":"Let me get back to you on that.","ko":"그 부분은 확인 후 알려 드리겠습니다.","pron":"렛 미 겟 백 투 유 온 댓."},
+{"en":"Could you repeat the question slowly?","ko":"질문을 천천히 다시 말씀해 주시겠어요?","pron":"쿠쥬 리피트 더 퀘스천 슬로울리?"},
+{"en":"I believe the figure was about ten percent.","ko":"대략 십 퍼센트였던 것으로 압니다.","pron":"아이 빌리브 더 피겨 워즈 어바웃 텐 퍼센트."},
+{"en":"That's partly covered in the next slide.","ko":"그건 다음 장에 일부 나옵니다.","pron":"댓츠 파틀리 커버드 인 더 넥스트 슬라이드."},
+{"en":"Good point, I'll note it down.","ko":"좋은 지적이에요, 기록해 둘게요.","pron":"굿 포인트, 아일 노트 잇 다운."},
+{"en":"I'd like to check before I answer.","ko":"답하기 전에 확인해 보고 싶습니다.","pron":"아이드 라이크 투 첵 비포 아이 앤서."},
+{"en":"I appreciate the thoughtful question.","ko":"생각 깊은 질문 감사합니다.","pron":"아이 어프리시에이트 더 쏘트풀 퀘스천."},
+{"en":"Any other questions from the room?","ko":"다른 질문 있으신가요?","pron":"애니 아더 퀘스천스 프롬 더 룸?"}
+]},
+{"theme":"피드백 주기","items":[
+{"en":"Can I share a small suggestion?","ko":"작은 제안 하나 드려도 될까요?","pron":"캔 아이 셰어 어 스몰 서제스천?"},
+{"en":"The main strength is the clarity.","ko":"가장 좋은 점은 명확함이에요.","pron":"더 메인 스트렝쓰 이즈 더 클레러티."},
+{"en":"One thing could be shorter.","ko":"한 부분은 더 짧아도 좋겠어요.","pron":"원 씽 쿠드 비 쇼터."},
+{"en":"I'd suggest starting with an example.","ko":"예시로 시작하는 걸 제안해요.","pron":"아이드 서제스트 스타팅 위드 언 이그잼플."},
+{"en":"That part felt a bit rushed.","ko":"그 부분은 조금 급하게 느껴졌어요.","pron":"댓 파트 펠트 어 빗 러시트."},
+{"en":"Your tone made it easy to follow.","ko":"말투가 편해서 따라가기 쉬웠어요.","pron":"유어 톤 메이드 잇 이지 투 팔로우."},
+{"en":"This is only a suggestion, of course.","ko":"물론 그냥 제안일 뿐이에요.","pron":"디스 이즈 온리 어 서제스천, 오브 코스."},
+{"en":"I hope that's helpful.","ko":"도움이 되었으면 좋겠어요.","pron":"아이 홉 댓츠 헬프풀."},
+{"en":"I'd be glad to look at it again.","ko":"다시 봐 드릴 수 있어요.","pron":"아이드 비 글래드 투 룩 앳 잇 어게인."},
+{"en":"Overall, it was well done.","ko":"전체적으로 잘 하셨어요.","pron":"오버올, 잇 워즈 웰 던."}
+]},
+{"theme":"피드백 받기","items":[
+{"en":"Thanks, that's really useful.","ko":"고마워요, 정말 유용해요.","pron":"땡큐, 댓츠 리얼리 유즈풀."},
+{"en":"I hadn't thought of that part.","ko":"그 부분은 생각 못 했어요.","pron":"아이 해든트 쏘트 오브 댓 파트."},
+{"en":"That's fair feedback, I agree.","ko":"타당한 피드백이에요, 동의해요.","pron":"댓츠 페어 피드백, 아이 어그리."},
+{"en":"I'll revise it and send it again.","ko":"수정해서 다시 보낼게요.","pron":"아일 리바이즈 잇 앤드 센드 잇 어게인."},
+{"en":"Could you give me a concrete example?","ko":"구체적인 예를 하나 들어 주시겠어요?","pron":"쿠쥬 기브 미 어 콘크리트 이그잼플?"},
+{"en":"That's harder than it sounds, but okay.","ko":"말처럼 쉽지 않지만 해 볼게요.","pron":"댓츠 하더 댄 잇 사운즈, 벗 오케이."},
+{"en":"I'll try it in the next version.","ko":"다음 버전에서 시도해 볼게요.","pron":"아일 트라이 잇 인 더 넥스트 버전."},
+{"en":"I appreciate you taking the time.","ko":"시간 내 주셔서 감사해요.","pron":"아이 어프리시에이트 유 테이킹 더 타임."},
+{"en":"It's a little disappointing, honestly.","ko":"솔직히 조금 아쉽긴 해요.","pron":"잇츠 어 리틀 디서포인팅, 어네슬리."},
+{"en":"I'll take what's useful from it.","ko":"유용한 부분은 반영할게요.","pron":"아일 테이크 왓츠 유즈풀 프롬 잇."}
+]}
+]

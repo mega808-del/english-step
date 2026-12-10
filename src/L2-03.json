@@ -1,0 +1,122 @@
+[
+{"theme":"주차하기","items":[
+{"en":"Where can I park around here?","ko":"이 근처에 어디에 주차할 수 있어요?","pron":"웨어 캔 아이 파크 어라운드 히어?"},
+{"en":"Is there a parking lot nearby?","ko":"근처에 주차장 있어요?","pron":"이즈 데어 어 파킹 랏 니어바이?"},
+{"en":"How much per hour?","ko":"한 시간에 얼마예요?","pron":"하우 머치 펄 아워?"},
+{"en":"I'm parked in the wrong spot.","ko":"제가 엉뚱한 자리에 주차했어요.","pron":"아임 파크트 인 더 롱 스팟."},
+{"en":"Can I park here for ten minutes?","ko":"여기 10분만 주차해도 돼요?","pron":"캔 아이 파크 히어 포 텐 미닛스?"},
+{"en":"The gate won't open.","ko":"차단기가 안 열려요.","pron":"더 게이트 원트 오픈."},
+{"en":"I lost my parking ticket.","ko":"주차권을 잃어버렸어요.","pron":"아이 로스트 마이 파킹 티켓."},
+{"en":"Is this spot for residents only?","ko":"이 자리 주민 전용이에요?","pron":"이즈 디스 스팟 포 레지던츠 온리?"},
+{"en":"Please move your car a little.","ko":"차를 조금만 옮겨 주세요.","pron":"플리즈 무브 유어 카 어 리틀."},
+{"en":"I'll be back before six.","ko":"6시 전에 돌아올게요.","pron":"아일 비 백 비포 식스."}
+]},
+{"theme":"주유소","items":[
+{"en":"Fill it up with regular, please.","ko":"일반유 가득 넣어 주세요.","pron":"필 잇 업 위드 레귤러, 플리즈."},
+{"en":"Twenty dollars of gas, please.","ko":"기름 20달러어치 주세요.","pron":"트웬티 달러스 오브 개스, 플리즈."},
+{"en":"Where is the air pump?","ko":"공기 주입기는 어디 있어요?","pron":"웨어 이즈 디 에어 펌프?"},
+{"en":"Could you check my tires?","ko":"타이어 좀 봐 주시겠어요?","pron":"쿠쥬 첵 마이 타이어스?"},
+{"en":"The windshield is very dirty.","ko":"앞유리가 너무 더러워요.","pron":"더 윈드실드 이즈 베리 더티."},
+{"en":"Can I pay at the pump?","ko":"주유기에서 바로 결제되나요?","pron":"캔 아이 페이 앳 더 펌프?"},
+{"en":"My car takes diesel, not gas.","ko":"제 차는 휘발유가 아니라 경유예요.","pron":"마이 카 테이크스 디젤, 낫 개스."},
+{"en":"Do you sell coffee inside?","ko":"안에서 커피 팔아요?","pron":"두 유 셀 커피 인사이드?"},
+{"en":"The restroom is out of order.","ko":"화장실이 고장 났어요.","pron":"더 레스트룸 이즈 아웃 오브 오더."},
+{"en":"Thanks, have a good day.","ko":"고마워요, 좋은 하루 보내세요.","pron":"땡스, 해브 어 굿 데이."}
+]},
+{"theme":"자동차 정비","items":[
+{"en":"My car is making a strange sound.","ko":"차에서 이상한 소리가 나요.","pron":"마이 카 이즈 메이킹 어 스트레인지 사운드."},
+{"en":"I need an oil change.","ko":"엔진오일 교환해야 해요.","pron":"아이 니드 언 오일 체인지."},
+{"en":"The brakes feel weak.","ko":"브레이크가 약하게 느껴져요.","pron":"더 브레이크스 필 윅."},
+{"en":"How long will the repair take?","ko":"수리 얼마나 걸려요?","pron":"하우 롱 윌 더 리페어 테이크?"},
+{"en":"Can you check the engine light?","ko":"엔진 경고등 좀 봐 주시겠어요?","pron":"캔 유 첵 디 엔진 라이트?"},
+{"en":"Do I need to leave the car here?","ko":"차를 여기 두고 가야 하나요?","pron":"두 아이 니드 투 리브 더 카 히어?"},
+{"en":"How much will it cost in total?","ko":"총 얼마 나올까요?","pron":"하우 머치 윌 잇 코스트 인 토탈?"},
+{"en":"It started yesterday evening.","ko":"어제 저녁부터 그러기 시작했어요.","pron":"잇 스타티드 예스터데이 이브닝."},
+{"en":"Could you call me when it's done?","ko":"다 되면 전화 주시겠어요?","pron":"쿠쥬 콜 미 웬 잇츠 던?"},
+{"en":"I'll pick it up tomorrow morning.","ko":"내일 아침에 찾으러 올게요.","pron":"아일 픽 잇 업 투마로우 모닝."}
+]},
+{"theme":"렌터카","items":[
+{"en":"I'd like to rent a car for three days.","ko":"사흘 동안 차를 빌리고 싶어요.","pron":"아이드 라이크 투 렌트 어 카 포 쓰리 데이스."},
+{"en":"Is insurance included?","ko":"보험 포함이에요?","pron":"이즈 인슈어런스 인클루디드?"},
+{"en":"I need an automatic, please.","ko":"오토매틱으로 부탁해요.","pron":"아이 니드 언 오토매틱, 플리즈."},
+{"en":"Can I return it in another city?","ko":"다른 도시에서 반납할 수 있어요?","pron":"캔 아이 리턴 잇 인 어나더 시티?"},
+{"en":"The tank was full when I got it.","ko":"받을 때 기름이 가득이었어요.","pron":"더 탱크 워즈 풀 웬 아이 갓 잇."},
+{"en":"Where do I drop off the keys?","ko":"열쇠는 어디에 두면 되나요?","pron":"웨어 두 아이 드롭 오프 더 키즈?"},
+{"en":"The car has a small dent in the back.","ko":"뒤쪽에 작은 찌그러진 곳이 있어요.","pron":"더 카 해즈 어 스몰 덴트 인 더 백."},
+{"en":"Do you need my driver's license?","ko":"제 운전면허증 필요해요?","pron":"두 유 니드 마이 드라이버스 라이선스?"},
+{"en":"Is there a mileage limit?","ko":"주행거리 제한 있어요?","pron":"이즈 데어 어 마일리지 리밋?"},
+{"en":"I'll be careful with the car.","ko":"차 조심해서 다닐게요.","pron":"아일 비 케어풀 위드 더 카."}
+]},
+{"theme":"공항 체크인","items":[
+{"en":"Where is the check-in counter for this flight?","ko":"이 항공편 체크인 카운터가 어디예요?","pron":"웨어 이즈 더 체크인 카운터 포 디스 플라이트?"},
+{"en":"I have one bag to check.","ko":"부칠 가방이 하나 있어요.","pron":"아이 해브 원 백 투 첵."},
+{"en":"How much does the extra bag cost?","ko":"가방 추가 요금은 얼마예요?","pron":"하우 머치 더즈 디 엑스트라 백 코스트?"},
+{"en":"Could I have an aisle seat?","ko":"창가 말고 복도 쪽으로 주시겠어요?","pron":"쿠드 아이 해브 언 아일 시트?"},
+{"en":"Where is the security check line?","ko":"보안검색 줄이 어디예요?","pron":"웨어 이즈 더 시큐리티 첵 라인?"},
+{"en":"Which gate does it leave from?","ko":"몇 번 게이트에서 출발해요?","pron":"위치 게이트 더즈 잇 리브 프롬?"},
+{"en":"Has the gate changed?","ko":"게이트 바뀌었어요?","pron":"해즈 더 게이트 체인지드?"},
+{"en":"My flight was delayed by an hour.","ko":"비행기가 한 시간 지연됐어요.","pron":"마이 플라이트 워즈 딜레이드 바이 언 아워."},
+{"en":"Where can I find a water fountain?","ko":"정수기 어디 있어요?","pron":"웨어 캔 아이 파인드 어 워터 파운틴?"},
+{"en":"Thank you, have a good flight.","ko":"감사합니다, 좋은 여행 되세요.","pron":"땡큐, 해브 어 굿 플라이트."}
+]},
+{"theme":"호텔 체크인","items":[
+{"en":"I have a reservation under this name.","ko":"이 이름으로 예약했어요.","pron":"아이 해브 어 레저베이션 언더 디스 네임."},
+{"en":"What time does breakfast start?","ko":"조식은 몇 시부터예요?","pron":"왓 타임 더즈 브렉퍼스트 스타트?"},
+{"en":"Is there a late check-out fee?","ko":"늦은 체크아웃 요금 있어요?","pron":"이즈 데어 어 레이트 체크아웃 피?"},
+{"en":"Could I get a room on a higher floor?","ko":"더 높은 층 방으로 주시겠어요?","pron":"쿠드 아이 겟 어 룸 온 어 하이어 플로어?"},
+{"en":"The hot water isn't coming out.","ko":"온수가 안 나와요.","pron":"더 핫 워터 이즌트 커밍 아웃."},
+{"en":"Could you send up extra towels?","ko":"수건 좀 더 올려 주시겠어요?","pron":"쿠쥬 센드 업 엑스트라 타월스?"},
+{"en":"Is there a quiet room on a lower floor?","ko":"낮은 층에 조용한 방 있어요?","pron":"이즈 데어 어 콰이엇 룸 온 어 로어 플로어?"},
+{"en":"Can I leave my bags after check-out?","ko":"체크아웃 후에 짐 맡길 수 있어요?","pron":"캔 아이 리브 마이 백스 애프터 체크아웃?"},
+{"en":"The wifi is very slow in my room.","ko":"제 방은 와이파이가 너무 느려요.","pron":"더 와이파이 이즈 베리 슬로우 인 마이 룸."},
+{"en":"Could I get a late check-out?","ko":"늦게 체크아웃할 수 있을까요?","pron":"쿠드 아이 겟 어 레이트 체크아웃?"}
+]},
+{"theme":"관광지 입장","items":[
+{"en":"Two adult tickets, please.","ko":"성인 두 장 주세요.","pron":"투 어덜트 티켓스, 플리즈."},
+{"en":"Is there a discount for students?","ko":"학생 할인 있어요?","pron":"이즈 데어 어 디스카운트 포 스튜던츠?"},
+{"en":"What time does it close today?","ko":"오늘 몇 시에 문 닫아요?","pron":"왓 타임 더즈 잇 클로즈 투데이?"},
+{"en":"Can I take pictures inside?","ko":"안에서 사진 찍어도 돼요?","pron":"캔 아이 테이크 픽처스 인사이드?"},
+{"en":"How long does the tour take?","ko":"관람은 얼마나 걸려요?","pron":"하우 롱 더즈 더 투어 테이크?"},
+{"en":"Is there an elevator to the top?","ko":"꼭대기까지 엘리베이터 있어요?","pron":"이즈 데어 언 엘리베이터 투 더 탑?"},
+{"en":"Where is the entrance?","ko":"입구가 어디예요?","pron":"웨어 이즈 디 엔트런스?"},
+{"en":"Do you have a map in English?","ko":"영어 지도 있어요?","pron":"두 유 해브 어 맵 인 잉글리시?"},
+{"en":"Where can I buy a ticket?","ko":"표는 어디서 사요?","pron":"웨어 캔 아이 바이 어 티켓?"},
+{"en":"This place is more beautiful than I expected.","ko":"생각보다 훨씬 아름다운 곳이네요.","pron":"디스 플레이스 이즈 모어 뷰티풀 댄 아이 익스펙티드."}
+]},
+{"theme":"현금자동지급기","items":[
+{"en":"Is there an ATM near here?","ko":"이 근처에 ATM 있어요?","pron":"이즈 데어 언 에이티엠 니어 히어?"},
+{"en":"Does this machine take foreign cards?","ko":"이 기계 해외 카드 되나요?","pron":"더즈 디스 머신 테이크 포린 카드스?"},
+{"en":"I'd like to take out cash.","ko":"현금을 뽑고 싶어요.","pron":"아이드 라이크 투 테이크 아웃 캐시."},
+{"en":"The machine ate my card.","ko":"기계가 카드를 삼켰어요.","pron":"더 머신 에이트 마이 카드."},
+{"en":"It says I have insufficient funds.","ko":"잔액이 부족하다고 나와요.","pron":"잇 세즈 아이 해브 인서피션트 펀즈."},
+{"en":"Can I choose the language here?","ko":"여기서 언어 선택할 수 있어요?","pron":"캔 아이 추즈 더 랭귀지 히어?"},
+{"en":"How much is the withdrawal fee?","ko":"출금 수수료 얼마예요?","pron":"하우 머치 이즈 더 위드드로얼 피?"},
+{"en":"The receipt didn't print.","ko":"영수증이 안 나왔어요.","pron":"더 리싯 디든트 프린트."},
+{"en":"Please step back from the machine.","ko":"기계에서 조금 물러나 주세요.","pron":"플리즈 스텝 백 프롬 더 머신."},
+{"en":"Thanks, I'll try the next one.","ko":"고마워요, 다음 거 해 볼게요.","pron":"땡스, 아일 트라이 더 넥스트 원."}
+]},
+{"theme":"환전하기","items":[
+{"en":"I'd like to exchange dollars for won.","ko":"달러를 원으로 바꾸고 싶어요.","pron":"아이드 라이크 투 익스체인지 달러스 포 원."},
+{"en":"What's the exchange rate today?","ko":"오늘 환율이 얼마예요?","pron":"왓츠 디 익스체인지 레이트 투데이?"},
+{"en":"Is there a fee?","ko":"수수료 있어요?","pron":"이즈 데어 어 피?"},
+{"en":"I have a hundred dollars in cash.","ko":"현금 100달러 있어요.","pron":"아이 해브 어 헌드레드 달러스 인 캐시."},
+{"en":"Could I get smaller bills?","ko":"작은 단위 지폐로 주시겠어요?","pron":"쿠드 아이 겟 스몰러 빌스?"},
+{"en":"Do you accept traveler's checks?","ko":"여행자 수표 받아요?","pron":"두 유 억셉트 트래블러스 첵스?"},
+{"en":"I need some coins for the bus.","ko":"버스 탈 동전이 좀 필요해요.","pron":"아이 니드 썸 코인스 포 더 버스."},
+{"en":"Where is the exchange booth?","ko":"환전소가 어디예요?","pron":"웨어 이즈 디 익스체인지 부스?"},
+{"en":"The rate is better at the airport.","ko":"공항 환율이 더 나아요.","pron":"더 레이트 이즈 베터 앳 디 에어포트."},
+{"en":"Please count it in front of me.","ko":"앞에서 세어 주세요.","pron":"플리즈 카운트 잇 인 프론트 오브 미."}
+]},
+{"theme":"우체국","items":[
+{"en":"I'd like to mail this letter.","ko":"이 편지 보내려고요.","pron":"아이드 라이크 투 메일 디스 레터."},
+{"en":"How much is a stamp for overseas?","ko":"해외 우표 얼마예요?","pron":"하우 머치 이즈 어 스탬프 포 오버시즈?"},
+{"en":"It should arrive within a week.","ko":"일주일 안에 도착할 거예요.","pron":"잇 슈드 어라이브 위드인 어 위크."},
+{"en":"Can I send this by express mail?","ko":"이거 빠른 우편으로 보낼 수 있어요?","pron":"캔 아이 센드 디스 바이 익스프레스 메일?"},
+{"en":"Please write the address clearly.","ko":"주소를 또박또박 써 주세요.","pron":"플리즈 라이트 디 어드레스 클리어리."},
+{"en":"I need a box for these books.","ko":"이 책 넣을 상자가 필요해요.","pron":"아이 니드 어 박스 포 디즈 북스."},
+{"en":"Is the post office open on Saturday?","ko":"우체국 토요일에 열어요?","pron":"이즈 더 포스트 오피스 오픈 온 새터데이?"},
+{"en":"I'm here to pick up a package.","ko":"소포 찾으러 왔어요.","pron":"아임 히어 투 픽 업 어 패키지."},
+{"en":"Do I need to show my ID?","ko":"신분증 보여 드려야 해요?","pron":"두 아이 니드 투 쇼 마이 아이디?"},
+{"en":"Thank you, that's all for today.","ko":"고마워요, 오늘은 이게 다예요.","pron":"땡큐, 댓츠 올 포 투데이."}
+]}
+]

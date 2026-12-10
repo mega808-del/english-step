@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b4d3e">
+<title>매일영어 연습 · 1~4단계 3,200문장</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark">EN</span>
+      <span class="brand-text">매일영어 연습</span>
+    </div>
+    <div class="topbar-actions">
+      <button id="settingsBtn" class="icon-btn" aria-label="설정">⚙</button>
+    </div>
+  </div>
+</header>
+
+<main id="home" class="screen">
+  <section class="resume-card" id="resumeCard">
+    <div class="resume-top">
+      <div>
+        <p class="resume-label">이어서 공부하기</p>
+        <p class="resume-title" id="resumeTitle">기초 1 · 인사·안부</p>
+      </div>
+      <div class="resume-count" id="resumeCount"><b>0</b><span>/ 320묶음</span></div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="resumeBar"></div></div>
+    <div class="level-bars" id="levelBars"></div>
+    <button class="primary-btn" id="resumeBtn">이어서 공부하기 →</button>
+  </section>
+
+  <div class="tabs" id="tabs" role="tablist">
+    <button class="tab is-active" data-tab="1" role="tab"><b>1단계</b><span>기초</span></button>
+    <button class="tab" data-tab="2" role="tab"><b>2단계</b><span>확장</span></button>
+    <button class="tab" data-tab="3" role="tab"><b>3단계</b><span>중급</span></button>
+    <button class="tab" data-tab="4" role="tab"><b>4단계</b><span>고급</span></button>
+    <button class="tab" data-tab="star" role="tab"><b>⭐ 별표</b><span>복습</span></button>
+  </div>
+
+  <div class="search-row">
+    <input id="searchInput" type="search" inputmode="search" autocomplete="off"
+           placeholder="🔍 영어 · 한국어 · 주제 검색" aria-label="문장 검색">
+  </div>
+
+  <p class="list-note" id="listNote"></p>
+  <div id="setList" class="set-list"></div>
+  <div id="searchResults" class="search-results" hidden></div>
+</main>
+
+<section id="study" class="screen study" hidden aria-live="polite">
+  <div class="study-top">
+    <button class="back-btn" id="backBtn" aria-label="목록으로">← 목록</button>
+    <div class="study-title">
+      <span class="study-label" id="studyLabel">기초 1</span>
+      <span class="study-theme" id="studyTheme">인사·안부</span>
+    </div>
+    <span class="study-done-mark" id="studyDoneMark" hidden>✅</span>
+  </div>
+
+  <div class="player">
+    <button class="play-all" id="playAllBtn"><span class="play-icon">▶</span><span id="playAllText">전체 듣기</span></button>
+    <div class="speed-group" id="speedGroup" role="group" aria-label="재생 속도">
+      <button class="speed-btn" data-speed="0.8">0.8x</button>
+      <button class="speed-btn is-active" data-speed="1">1.0x</button>
+      <button class="speed-btn" data-speed="1.2">1.2x</button>
+    </div>
+    <button class="repeat-btn" id="repeatBtn" aria-pressed="false">🔁 반복</button>
+  </div>
+
+  <div class="mode-group" id="modeGroup" role="group" aria-label="보기 방식">
+    <button class="mode-btn is-active" data-mode="all">전체 보기</button>
+    <button class="mode-btn" data-mode="ko">한국어만 보고 말하기</button>
+    <button class="mode-btn" data-mode="en">영어만 보고 말하기</button>
+  </div>
+
+  <ol class="sentence-list" id="sentenceList"></ol>
+
+  <div class="study-bottom">
+    <button class="done-btn" id="doneBtn">✅ 이 묶음 완료 체크</button>
+    <button class="next-btn" id="nextBtn">다음 묶음 →</button>
+  </div>
+</section>
+
+<div class="modal" id="settingsModal" hidden>
+  <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-head">
+      <h2 id="settingsTitle">설정</h2>
+      <button class="icon-btn" id="closeSettings" aria-label="닫기">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="setting-block">
+        <h3>학습 기록 백업</h3>
+        <p class="hint">완료 표시와 별표 문장을 JSON 파일로 저장합니다.</p>
+        <div class="btn-row">
+          <button class="ghost-btn" id="exportBtn">JSON 내려받기</button>
+          <label class="ghost-btn file-btn">JSON 복원<input type="file" id="importFile" accept="application/json,.json"></label>
+        </div>
+      </div>
+      <div class="setting-block">
+        <h3>학습 기록 초기화</h3>
+        <p class="hint">완료 표시와 별표를 모두 지웁니다.</p>
+        <button class="ghost-btn danger" id="resetBtn">기록 지우기</button>
+      </div>
+      <div class="setting-block">
+        <h3>앱 정보</h3>
+        <p class="hint" id="appInfo">1~4단계 · 320묶음 · 3,200문장 · Jenny 음성</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<audio id="audio" preload="metadata"></audio>
+
+<script src="app.js"></script>
+</body>
+</html>

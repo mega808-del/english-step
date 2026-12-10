@@ -1,0 +1,122 @@
+[
+{"theme":"정중한 부탁","items":[
+{"en":"Would it be possible to change the date?","ko":"혹시 날짜를 바꿀 수 있을까요?","pron":"우드 잇 비 파서블 투 체인지 더 데이트?"},
+{"en":"I was wondering if you could help me.","ko":"혹시 저를 도와주실 수 있을까 해서요.","pron":"아이 워즈 원더링 이프 유 쿠드 헬프 미."},
+{"en":"Could I ask a small favor?","ko":"작은 부탁 하나 드려도 될까요?","pron":"쿠드 아이 애스크 어 스몰 페이버?"},
+{"en":"If it's not too much trouble.","ko":"너무 번거롭지 않다면요.","pron":"이프 잇츠 낫 투 멀치 트러블."},
+{"en":"I'd really appreciate your help.","ko":"도와주시면 정말 감사하겠습니다.","pron":"아이드 리얼리 어프리시에이트 유어 헬프."},
+{"en":"Whenever you have time is fine.","ko":"시간 되실 때 하시면 돼요.","pron":"웬에버 유 해브 타임 이즈 파인."},
+{"en":"Could you let me know by tomorrow?","ko":"내일까지 알려 주실 수 있어요?","pron":"쿠쥬 렛 미 노 바이 투마로우?"},
+{"en":"I'm sorry to keep asking.","ko":"자꾸 부탁드려 죄송해요.","pron":"아임 쏘리 투 킵 애스킹."},
+{"en":"Please don't feel pressured.","ko":"부담 갖지 마세요.","pron":"플리즈 돈트 필 프레셔드."},
+{"en":"Thank you, that means a lot.","ko":"고마워요, 정말 큰 힘이 돼요.","pron":"땡큐, 댓 민즈 어 랏."}
+]},
+{"theme":"정중히 거절하기","items":[
+{"en":"I'm afraid I can't make it this time.","ko":"이번엔 어려울 것 같아요.","pron":"아임 어프레이드 아이 캔트 메이크 잇 디스 타임."},
+{"en":"Thanks for asking, but I'll pass.","ko":"물어봐 줘서 고맙지만 사양할게요.","pron":"땡큐 포 애스킹, 벗 아일 패스."},
+{"en":"I have other plans that day.","ko":"그날은 다른 일정이 있어요.","pron":"아이 해브 아더 플랜스 댓 데이."},
+{"en":"It's not really my thing, sorry.","ko":"제 취향은 아니라서요, 미안해요.","pron":"잇츠 낫 리얼리 마이 씽, 쏘리."},
+{"en":"Maybe next time would work better.","ko":"다음 번이 더 좋을 것 같아요.","pron":"메이비 넥스트 타임 우드 웍 베터."},
+{"en":"I'd rather not, if you don't mind.","ko":"괜찮으시다면 사양하고 싶어요.","pron":"아이드 래더 낫, 이프 유 돈트 마인드."},
+{"en":"I don't think I can do that.","ko":"그건 제가 못 할 것 같아요.","pron":"아이 돈트 싱크 아이 캔 두 댓."},
+{"en":"Sorry, that's too much for me now.","ko":"죄송해요, 지금 제겐 너무 벅차요.","pron":"쏘리, 댓츠 투 멀치 포 미 나우."},
+{"en":"I hope you understand.","ko":"이해해 주시길 바라요.","pron":"아이 홉 유 언더스탠드."},
+{"en":"Let's keep it in mind for later.","ko":"나중을 위해 기억해 둘게요.","pron":"렛츠 킵 잇 인 마인드 포 레이터."}
+]},
+{"theme":"사과하기","items":[
+{"en":"I'm really sorry about that.","ko":"그 일 정말 죄송해요.","pron":"아임 리얼리 쏘리 어바웃 댓."},
+{"en":"It was my mistake, I admit it.","ko":"제 실수였어요, 인정합니다.","pron":"잇 워즈 마이 미스테이크, 아이 어드밋 잇."},
+{"en":"I didn't mean it that way.","ko":"그런 뜻은 아니었어요.","pron":"아이 디든트 민 잇 댓 웨이."},
+{"en":"I should have told you earlier.","ko":"더 일찍 말했어야 했어요.","pron":"아이 슈드 해브 톨드 유 얼리어."},
+{"en":"I understand why you're upset.","ko":"화나신 이유를 이해해요.","pron":"아이 언더스탠드 와이 유어 업셋."},
+{"en":"I'll make sure it doesn't happen again.","ko":"다시는 안 그렇게 되게 할게요.","pron":"아일 메이크 슈어 잇 더즌트 해픈 어게인."},
+{"en":"Can we talk about it calmly?","ko":"차분하게 이야기해 볼 수 있을까요?","pron":"캔 위 토크 어바웃 잇 캄리?"},
+{"en":"Thanks for telling me honestly.","ko":"솔직하게 말해 줘서 고마워요.","pron":"땡큐 포 텔링 미 어네슬리."},
+{"en":"I appreciate your understanding.","ko":"이해해 주셔서 감사해요.","pron":"아이 어프리시에이트 유어 언더스탠딩."},
+{"en":"Let's move past this.","ko":"이 일은 넘어가요.","pron":"렛츠 무브 패스트 디스."}
+]},
+{"theme":"칭찬하기","items":[
+{"en":"You did a great job on this.","ko":"이거 정말 잘하셨어요.","pron":"유 디드 어 그레이트 잡 온 디스."},
+{"en":"Your presentation was very clear.","ko":"발표가 아주 명확했어요.","pron":"유어 프레젠테이션 워즈 베리 클리어."},
+{"en":"I like how you handled that.","ko":"그걸 처리하신 방식이 좋아요.","pron":"아이 라이크 하우 유 핸들드 댓."},
+{"en":"You have a good eye for detail.","ko":"디테일을 잘 보시네요.","pron":"유 해브 어 굿 아이 포 디테일."},
+{"en":"That was a smart idea.","ko":"좋은 아이디어였어요.","pron":"댓 워즈 어 스마트 아이디어."},
+{"en":"You've improved so much.","ko":"정말 많이 늘었어요.","pron":"유브 임프루브드 쏘 멀치."},
+{"en":"Your cooking is always wonderful.","ko":"요리 솜씨가 늘 훌륭해요.","pron":"유어 쿡킹 이즈 올웨이즈 원더풀."},
+{"en":"I admire how patient you are.","ko":"얼마나 참을성 있으신지 존경해요.","pron":"아이 어드마이어 하우 페이션트 유 아."},
+{"en":"Don't be modest, it was really good.","ko":"겸손해하지 마세요, 정말 좋았어요.","pron":"돈트 비 마디스트, 잇 워즈 리얼리 굿."},
+{"en":"You made my day with that.","ko":"덕분에 기분 좋은 하루였어요.","pron":"유 메이드 마이 데이 위드 댓."}
+]},
+{"theme":"격려하기","items":[
+{"en":"You're doing better than you think.","ko":"생각보다 잘하고 있어요.","pron":"유어 두잉 베터 댄 유 싱크."},
+{"en":"It's okay to take it slow.","ko":"천천히 해도 괜찮아요.","pron":"잇츠 오케이 투 테이크 잇 슬로우."},
+{"en":"Everyone starts somewhere.","ko":"누구나 처음이 있어요.","pron":"에브리원 스타츠 썸웨어."},
+{"en":"One mistake doesn't define you.","ko":"한 번의 실수가 당신을 정의하지 않아요.","pron":"원 미스테이크 더즌트 디파인 유."},
+{"en":"I believe you can do this.","ko":"당신은 해낼 수 있다고 믿어요.","pron":"아이 빌리브 유 캔 두 디스."},
+{"en":"You've come a long way already.","ko":"이미 많이 왔어요.","pron":"유브 컴 어 롱 웨이 올레디."},
+{"en":"Don't compare yourself to others.","ko":"다른 사람과 비교하지 마세요.","pron":"돈트 컴페어 유어셀프 투 아더스."},
+{"en":"Take a break if you need one.","ko":"필요하면 쉬어도 돼요.","pron":"테이크 어 브레이크 이프 유 니드 원."},
+{"en":"I'm here if you need to talk.","ko":"이야기하고 싶으면 저 여기 있어요.","pron":"아임 히어 이프 유 니드 투 토크."},
+{"en":"You'll get there, I'm sure.","ko":"분명 해낼 거예요.","pron":"유얼 겟 데어, 아임 슈어."}
+]},
+{"theme":"조언 구하기","items":[
+{"en":"What would you do if you were me?","ko":"당신이라면 어떻게 하겠어요?","pron":"왓 우쥬 두 이프 유 워 미?"},
+{"en":"Do you think this is a good idea?","ko":"이게 좋은 생각인 것 같아요?","pron":"두 유 싱크 디스 이즈 어 굿 아이디어?"},
+{"en":"I'd like your honest opinion.","ko":"솔직한 의견을 듣고 싶어요.","pron":"아이드 라이크 유어 어니스트 어피니언."},
+{"en":"How did you deal with this before?","ko":"예전에 이런 일 어떻게 해결하셨어요?","pron":"하우 디드 유 딜 위드 디스 비포?"},
+{"en":"Am I overthinking this?","ko":"제가 너무 꼬아서 생각하는 걸까요?","pron":"앰 아이 오버씽킹 디스?"},
+{"en":"Is there anything I'm missing?","ko":"제가 놓친 게 있을까요?","pron":"이즈 데어 애니씽 아임 미싱?"},
+{"en":"Which one would you choose?","ko":"어느 쪽을 고르시겠어요?","pron":"위치 원 우쥬 추즈?"},
+{"en":"I could use a second opinion.","ko":"다른 의견을 듣고 싶어요.","pron":"아이 쿠드 유즈 어 세컨드 어피니언."},
+{"en":"That's a good question, let me think.","ko":"좋은 질문이네요, 잠깐 생각해 볼게요.","pron":"댓츠 어 굿 퀘스천, 렛 미 싱크."},
+{"en":"Thanks, that gives me a lot to think about.","ko":"고마워요, 생각할 거리가 많네요.","pron":"땡큐, 댓 기브스 미 어 랏 투 싱크 어바웃."}
+]},
+{"theme":"조언하기","items":[
+{"en":"If I were you, I'd wait a little.","ko":"저라면 조금 기다릴 것 같아요.","pron":"이프 아이 워 유, 아이드 웨이트 어 리틀."},
+{"en":"Have you thought about the other option?","ko":"다른 선택지는 생각해 봤어요?","pron":"해브 유 쏘트 어바웃 디 아더 옵션?"},
+{"en":"It might be worth asking them directly.","ko":"그쪽에 직접 물어보는 게 좋을 수도 있어요.","pron":"잇 마이트 비 워스 애스킹 뎀 다이렉트리."},
+{"en":"Try not to decide when you're tired.","ko":"피곤할 때 결정하지 마세요.","pron":"트라이 낫 투 디사이드 웬 유어 타이어드."},
+{"en":"Start small and see how it feels.","ko":"작게 시작해서 어떤지 봐요.","pron":"스타트 스몰 앤드 씨 하우 잇 필스."},
+{"en":"You don't have to solve it today.","ko":"오늘 다 해결하지 않아도 돼요.","pron":"유 돈트 해브 투 솔브 잇 투데이."},
+{"en":"Talk to someone who's done it before.","ko":"해 본 사람과 이야기해 보세요.","pron":"토크 투 썸원 후즈 던 잇 비포."},
+{"en":"Trust your first feeling on this.","ko":"이건 첫 느낌을 믿어 보세요.","pron":"트러스트 유어 퍼스트 필링 온 디스."},
+{"en":"Either way, it's not the end.","ko":"어느 쪽이든 끝은 아니에요.","pron":"아이더 웨이, 잇츠 낫 디 엔드."},
+{"en":"I hope it works out well for you.","ko":"잘 풀리길 바랄게요.","pron":"아이 홉 잇 웍스 아웃 웰 포 유."}
+]},
+{"theme":"의견 묻기","items":[
+{"en":"What do you think about this plan?","ko":"이 계획에 대해 어떻게 생각해요?","pron":"왓 두 유 싱크 어바웃 디스 플랜?"},
+{"en":"How does that sound to you?","ko":"어떻게 들려요?","pron":"하우 더즈 댓 사운드 투 유?"},
+{"en":"Do you agree with that?","ko":"그 말에 동의해요?","pron":"두 유 어그리 위드 댓?"},
+{"en":"What's your take on the situation?","ko":"이 상황에 대해 어떻게 보세요?","pron":"왓츠 유어 테이크 온 더 시추에이션?"},
+{"en":"Does this make sense to you?","ko":"이해가 되세요?","pron":"더즈 디스 메이크 센스 투 유?"},
+{"en":"Is there anything you'd change?","ko":"바꾸고 싶은 게 있어요?","pron":"이즈 데어 애니씽 유드 체인지?"},
+{"en":"How do you feel about moving the date?","ko":"날짜를 옮기는 것에 대해 어떻게 생각해요?","pron":"하우 두 유 필 어바웃 무빙 더 데이트?"},
+{"en":"Would that work for everyone here?","ko":"여기 다들 괜찮으세요?","pron":"우드 댓 웍 포 에브리원 히어?"},
+{"en":"I'd like to hear both sides.","ko":"양쪽 이야기를 다 듣고 싶어요.","pron":"아이드 라이크 투 히어 보쓰 사이즈."},
+{"en":"Thanks for sharing your view.","ko":"의견 나눠 줘서 고마워요.","pron":"땡큐 포 셰어링 유어 뷰."}
+]},
+{"theme":"의견 말하기","items":[
+{"en":"In my opinion, it's too early.","ko":"제 생각엔 너무 이른 것 같아요.","pron":"인 마이 어피니언, 잇츠 투 얼리."},
+{"en":"I think we're missing something.","ko":"뭔가 놓치고 있는 것 같아요.","pron":"아이 싱크 위어 미싱 썸씽."},
+{"en":"From my experience, that rarely works.","ko":"제 경험상 그건 거의 안 통해요.","pron":"프롬 마이 익스피리언스, 댓 레얼리 웍스."},
+{"en":"I feel the opposite, actually.","ko":"사실 저는 반대예요.","pron":"아이 필 디 오퍼짓, 액추얼리."},
+{"en":"It seems reasonable to me.","ko":"저한테는 합리적으로 보여요.","pron":"잇 심스 리저너블 투 미."},
+{"en":"I'm not sure I agree with that.","ko":"그 말에는 동의하기 어려워요.","pron":"아임 낫 슈어 아이 어그리 위드 댓."},
+{"en":"Let me explain why I think so.","ko":"왜 그렇게 생각하는지 설명할게요.","pron":"렛 미 익스플레인 와이 아이 싱크 쏘."},
+{"en":"That's one way to look at it.","ko":"그렇게 볼 수도 있겠네요.","pron":"댓츠 원 웨이 투 룩 앳 잇."},
+{"en":"I could be wrong, of course.","ko":"물론 제가 틀릴 수도 있어요.","pron":"아이 쿠드 비 롱, 오브 코스."},
+{"en":"That's exactly how I see it.","ko":"제가 보는 것과 정확히 같아요.","pron":"댓츠 이그잭트리 하우 아이 씨 잇."}
+]},
+{"theme":"동의하기","items":[
+{"en":"I agree completely.","ko":"완전히 동의해요.","pron":"아이 어그리 컴플리틀리."},
+{"en":"That's a good point.","ko":"좋은 지적이에요.","pron":"댓츠 어 굿 포인트."},
+{"en":"You're right about that.","ko":"그 부분은 맞아요.","pron":"유어 라이트 어바웃 댓."},
+{"en":"I was thinking the same thing.","ko":"저도 같은 생각이었어요.","pron":"아이 워즈 씽킹 더 세임 씽."},
+{"en":"That makes perfect sense.","ko":"정말 일리 있어요.","pron":"댓 메이크스 퍼펙트 센스."},
+{"en":"Let's do it that way, then.","ko":"그럼 그렇게 해요.","pron":"렛츠 두 잇 댓 웨이, 덴."},
+{"en":"I see it the same way.","ko":"저도 같은 식으로 봐요.","pron":"아이 씨 잇 더 세임 웨이."},
+{"en":"Good, so we're on the same page.","ko":"좋아요, 우리 생각이 같네요.","pron":"굿, 쏘 위어 온 더 세임 페이지."},
+{"en":"That settles it for me.","ko":"그걸로 저는 정리됐어요.","pron":"댓 세틀스 잇 포 미."},
+{"en":"Glad we agree on this.","ko":"이 부분 의견이 같아서 다행이에요.","pron":"글래드 위 어그리 온 디스."}
+]}
+]

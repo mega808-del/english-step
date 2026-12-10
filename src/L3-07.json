@@ -1,0 +1,122 @@
+[
+{"theme":"약속을 어겼을 때","items":[
+{"en":"I'm sorry I forgot our plan.","ko":"우리 약속을 잊어버려서 미안해요.","pron":"아임 쏘리 아이 포갓 아워 플랜."},
+{"en":"I didn't mean to let you down.","ko":"당신을 실망시킬 생각은 아니었어요.","pron":"아이 디든트 민 투 렛 유 다운."},
+{"en":"An emergency came up at home.","ko":"집에 급한 일이 생겼어요.","pron":"언 이머전시 케임 업 앳 홈."},
+{"en":"I should have called you right away.","ko":"바로 전화했어야 했어요.","pron":"아이 슈드 해브 콜드 유 라이트 어웨이."},
+{"en":"I know that's not a good excuse.","ko":"변명이 안 된다는 걸 알아요.","pron":"아이 노 댓츠 낫 어 굿 익스큐스."},
+{"en":"Can we find another day soon?","ko":"조만간 다른 날로 잡을 수 있을까요?","pron":"캔 위 파인드 어나더 데이 순?"},
+{"en":"I'll make sure it doesn't repeat.","ko":"다시는 반복되지 않게 할게요.","pron":"아일 메이크 슈어 잇 더즌트 리피트."},
+{"en":"I understand if you're upset.","ko":"속상하신 거 이해해요.","pron":"아이 언더스탠드 이프 유어 업셋."},
+{"en":"You've been very patient with me.","ko":"저한테 정말 참아 주셨네요.","pron":"유브 빈 베리 페이션트 위드 미."},
+{"en":"Let me make it up to you.","ko":"제가 만회할게요.","pron":"렛 미 메이크 잇 업 투 유."}
+]},
+{"theme":"오해 풀기","items":[
+{"en":"I think we misunderstood each other.","ko":"우리 서로 오해한 것 같아요.","pron":"아이 싱크 위 미스언더스투드 이치 아더."},
+{"en":"That's not what I meant at all.","ko":"전혀 그런 뜻이 아니었어요.","pron":"댓츠 낫 왓 아이 멘 앳 올."},
+{"en":"Let me explain from the beginning.","ko":"처음부터 설명할게요.","pron":"렛 미 익스플레인 프롬 더 비기닝."},
+{"en":"I never said that, honestly.","ko":"솔직히 저는 그런 말을 안 했어요.","pron":"아이 네버 세드 댓, 어네슬리."},
+{"en":"It probably sounded worse than it was.","ko":"실제보다 심하게 들렸을 거예요.","pron":"잇 프로배블리 사운디드 워스 댄 잇 워즈."},
+{"en":"I can see why you took it that way.","ko":"그렇게 받아들이실 만했네요.","pron":"아이 캔 씨 와이 유 툭 잇 댓 웨이."},
+{"en":"Can we start over on this?","ko":"이 건은 처음부터 다시 해 볼까요?","pron":"캔 위 스타트 오버 온 디스?"},
+{"en":"Now it makes sense to me.","ko":"이제 이해가 되네요.","pron":"나우 잇 메이크스 센스 투 미."},
+{"en":"I'm glad we talked about it.","ko":"이야기하길 잘했어요.","pron":"아임 글래드 위 톡트 어바웃 잇."},
+{"en":"Let's not let it grow bigger.","ko":"이 일이 더 커지지 않게 해요.","pron":"렛츠 낫 렛 잇 그로우 비거."}
+]},
+{"theme":"화해하기","items":[
+{"en":"I don't want to fight over this.","ko":"이걸로 싸우고 싶지 않아요.","pron":"아이 돈트 원트 투 파이트 오버 디스."},
+{"en":"Your feelings matter to me.","ko":"당신 감정이 저한테 중요해요.","pron":"유어 필링스 매터 투 미."},
+{"en":"I'm sorry for what I said.","ko":"제가 한 말 미안해요.","pron":"아임 쏘리 포 왓 아이 세드."},
+{"en":"Let's leave this behind us.","ko":"이 일은 뒤로하고 넘어가요.","pron":"렛츠 리브 디스 비하인드 어스."},
+{"en":"I value our friendship too much.","ko":"우리 우정이 너무 소중해요.","pron":"아이 밸류 아워 프렌드십 투 멀치."},
+{"en":"We don't have to agree on everything.","ko":"모든 것에 동의할 필요는 없어요.","pron":"위 돈트 해브 투 어그리 온 에브리씽."},
+{"en":"Thanks for being honest with me.","ko":"솔직하게 말해 줘서 고마워요.","pron":"땡큐 포 비잉 어니스트 위드 미."},
+{"en":"I feel much better now.","ko":"지금은 마음이 훨씬 편해요.","pron":"아이 필 멀치 베터 나우."},
+{"en":"Let's have dinner together soon.","ko":"조만간 같이 저녁 먹어요.","pron":"렛츠 해브 디너 투게더 순."},
+{"en":"It's good to be okay again.","ko":"다시 괜찮아져서 좋아요.","pron":"잇츠 굿 투 비 오케이 어게인."}
+]},
+{"theme":"비밀 이야기","items":[
+{"en":"Can I tell you something private?","ko":"비밀스러운 이야기 하나 해도 될까요?","pron":"캔 아이 텔 유 썸씽 프라이빗?"},
+{"en":"Please keep this between us.","ko":"우리끼리만 알고 있어요.","pron":"플리즈 킵 디스 비트윈 어스."},
+{"en":"I haven't told anyone else yet.","ko":"아직 아무한테도 말 안 했어요.","pron":"아이 해븐트 톨드 애니원 엘스 옛."},
+{"en":"I trust you with this.","ko":"이건 당신을 믿고 말하는 거예요.","pron":"아이 트러스트 유 위드 디스."},
+{"en":"It's not a big deal, but it's personal.","ko":"큰일은 아닌데 사적인 일이에요.","pron":"잇츠 낫 어 빅 딜, 벗 잇츠 퍼스널."},
+{"en":"I feel lighter after saying it.","ko":"말하고 나니 마음이 가벼워요.","pron":"아이 필 라이터 애프터 세잉 잇."},
+{"en":"You can tell me anything, you know.","ko":"뭐든 말해도 돼요.","pron":"유 캔 텔 미 애니씽, 유 노."},
+{"en":"I won't bring it up again.","ko":"다시 꺼내지 않을게요.","pron":"아이 원트 브링 잇 업 어게인."},
+{"en":"Thanks for listening without judging.","ko":"판단 없이 들어 줘서 고마워요.","pron":"땡큐 포 리스닝 위드아웃 저징."},
+{"en":"That stays with me only.","ko":"저만 알고 있을게요.","pron":"댓 스테이스 위드 미 온리."}
+]},
+{"theme":"믿음","items":[
+{"en":"Trust takes time to build.","ko":"믿음은 쌓이는 데 시간이 걸려요.","pron":"트러스트 테이크스 타임 투 빌드."},
+{"en":"I trust you to do the right thing.","ko":"당신이 옳은 일을 할 거라고 믿어요.","pron":"아이 트러스트 유 투 두 더 라이트 씽."},
+{"en":"It's hard to trust after that.","ko":"그 일 이후로 믿기 어려워요.","pron":"잇츠 하드 투 트러스트 애프터 댓."},
+{"en":"Trust is broken easily, rebuilt slowly.","ko":"믿음은 쉽게 깨지고 천천히 회복돼요.","pron":"트러스트 이즈 브로큰 이질리, 리빌트 슬로울리."},
+{"en":"I appreciate that you kept your word.","ko":"약속을 지켜 주셔서 감사해요.","pron":"아이 어프리시에이트 댓 유 켑트 유어 워드."},
+{"en":"Actions say more than words.","ko":"말보다 행동이 더 중요해요.","pron":"액션스 세이 모어 댄 워즈."},
+{"en":"I'll prove it with time.","ko":"시간을 두고 보여 드릴게요.","pron":"아일 프루브 잇 위드 타임."},
+{"en":"You can count on me.","ko":"저를 믿으셔도 돼요.","pron":"유 캔 카운트 온 미."},
+{"en":"That means a lot coming from you.","ko":"당신이 그렇게 말해 주니 큰 힘이 돼요.","pron":"댓 민즈 어 랏 커밍 프롬 유."},
+{"en":"Good relationships start with trust.","ko":"좋은 관계는 믿음에서 시작해요.","pron":"굿 릴레이션십스 스타트 위드 트러스트."}
+]},
+{"theme":"우정","items":[
+{"en":"We've known each other for ten years.","ko":"우린 안 지 십 년 됐어요.","pron":"위브 노운 이치 아더 포 텐 이어스."},
+{"en":"Good friends don't need many words.","ko":"좋은 친구는 말이 많이 필요 없어요.","pron":"굿 프렌즈 돈트 니드 매니 워즈."},
+{"en":"She always tells me the truth.","ko":"그 친구는 항상 진실을 말해 줘요.","pron":"쉬 올웨이즈 텔스 미 더 트루쓰."},
+{"en":"We disagree but never fight.","ko":"의견은 다르지만 싸우지는 않아요.","pron":"위 디스어그리 벗 네버 파이트."},
+{"en":"Real friends show up when it's hard.","ko":"진짜 친구는 힘들 때 나타나요.","pron":"리얼 프렌즈 쇼 업 웬 잇츠 하드."},
+{"en":"I'm lucky to have you.","ko":"당신이 있어서 운이 좋아요.","pron":"아임 러키 투 해브 유."},
+{"en":"Distance doesn't change real friendship.","ko":"거리가 진짜 우정을 바꾸지는 않아요.","pron":"디스턴스 더즌트 체인지 리얼 프렌드십."},
+{"en":"Let's not lose touch again.","ko":"다시 연락 끊지 마요.","pron":"렛츠 낫 루즈 터치 어게인."},
+{"en":"I'll always make time for you.","ko":"당신을 위해 항상 시간 낼게요.","pron":"아일 올웨이즈 메이크 타임 포 유."},
+{"en":"Friends like you are rare.","ko":"당신 같은 친구는 드물어요.","pron":"프렌즈 라이크 유 아 레어."}
+]},
+{"theme":"가족 이야기","items":[
+{"en":"My family is small but close.","ko":"우리 가족은 작지만 가까워요.","pron":"마이 패밀리 이즈 스몰 벗 클로즈."},
+{"en":"We try to have dinner together on Sundays.","ko":"일요일엔 같이 저녁을 먹으려고 해요.","pron":"위 트라이 투 해브 디너 투게더 온 선데이스."},
+{"en":"My parents live in another city.","ko":"부모님은 다른 도시에 사세요.","pron":"마이 페어런츠 리브 인 어나더 시티."},
+{"en":"I call home every weekend.","ko":"주말마다 집에 전화해요.","pron":"아이 콜 홈 에브리 위켄드."},
+{"en":"Family isn't always easy, but it matters.","ko":"가족은 늘 쉽지는 않지만 소중해요.","pron":"패밀리 이즌트 올웨이즈 이지, 벗 잇 매터스."},
+{"en":"We had a small gathering last week.","ko":"지난주에 작은 모임이 있었어요.","pron":"위 해드 어 스몰 개더링 래스트 위크."},
+{"en":"My brother just moved nearby.","ko":"동생이 방금 근처로 이사 왔어요.","pron":"마이 브라더 저스트 무브드 니어바이."},
+{"en":"We look after each other.","ko":"우리는 서로를 챙겨요.","pron":"위 룩 애프터 이치 아더."},
+{"en":"It's noisy, but I like it.","ko":"시끄럽지만 좋아요.","pron":"잇츠 노이지, 벗 아이 라이크 잇."},
+{"en":"Home is where my family is.","ko":"가족이 있는 곳이 집이에요.","pron":"홈 이즈 웨어 마이 패밀리 이즈."}
+]},
+{"theme":"부모님","items":[
+{"en":"My mother worries about me a lot.","ko":"어머니는 저를 많이 걱정하세요.","pron":"마이 마더 워리스 어바웃 미 어 랏."},
+{"en":"My father taught me to be patient.","ko":"아버지는 인내를 가르쳐 주셨어요.","pron":"마이 파더 토트 미 투 비 페이션트."},
+{"en":"They're getting older these days.","ko":"요즘 부모님이 나이가 드세요.","pron":"데어 겟팅 올더 디즈 데이스."},
+{"en":"I try to visit them every month.","ko":"매달 찾아뵈려고 해요.","pron":"아이 트라이 투 비짓 댐 에브리 먼스."},
+{"en":"They don't ask for much.","ko":"부모님은 많이 바라지 않으세요.","pron":"데이 돈트 애스크 포 멀치."},
+{"en":"I learned cooking from my mother.","ko":"어머니께 요리를 배웠어요.","pron":"아이 런드 쿡킹 프롬 마이 마더."},
+{"en":"We don't always agree, but we talk.","ko":"늘 의견이 같진 않지만 이야기는 해요.","pron":"위 돈트 올웨이즈 어그리, 벗 위 토크."},
+{"en":"I should call them more often.","ko":"더 자주 전화해야겠어요.","pron":"아이 슈드 콜 댐 모어 오픈."},
+{"en":"They're proud of my work.","ko":"부모님은 제 일을 자랑스러워하세요.","pron":"데어 프라우드 오브 마이 웍."},
+{"en":"I'm grateful for everything they gave me.","ko":"주신 모든 것에 감사해요.","pron":"아임 그레이트풀 포 에브리씽 데이 게이브 미."}
+]},
+{"theme":"형제자매","items":[
+{"en":"I have one older sister.","ko":"누나가 한 명 있어요.","pron":"아이 해브 원 올더 시스터."},
+{"en":"We fought a lot as kids.","ko":"어릴 때 많이 싸웠어요.","pron":"위 팟트 어 랏 애즈 키즈."},
+{"en":"Now we talk almost every day.","ko":"지금은 거의 매일 이야기해요.","pron":"나우 위 토크 올모스트 에브리 데이."},
+{"en":"She gives the best advice.","ko":"그 사람이 가장 좋은 조언을 해 줘요.","pron":"쉬 기브스 더 베스트 어드바이스."},
+{"en":"My brother is very different from me.","ko":"남동생은 저와 아주 달라요.","pron":"마이 브라더 이즈 베리 디퍼런트 프롬 미."},
+{"en":"We share everything, even clothes.","ko":"옷까지 다 같이 써요.","pron":"위 셰어 에브리씽, 이븐 클로즈."},
+{"en":"He's the funniest person I know.","ko":"제가 아는 사람 중 제일 웃겨요.","pron":"히즈 더 퍼니스트 퍼슨 아이 노."},
+{"en":"We look out for each other.","ko":"우린 서로를 챙겨요.","pron":"위 룩 아웃 포 이치 아더."},
+{"en":"Growing up together helps now.","ko":"같이 자란 게 지금 도움이 돼요.","pron":"그로잉 업 투게더 헬프스 나우."},
+{"en":"I'm glad we became close.","ko":"가까워져서 좋아요.","pron":"아임 글래드 위 비케임 클로즈."}
+]},
+{"theme":"자녀 이야기","items":[
+{"en":"My daughter starts school this year.","ko":"올해 딸이 학교에 들어가요.","pron":"마이 도터 스타츠 스쿨 디스 이어."},
+{"en":"He asks questions all day long.","ko":"아들이 하루 종일 질문을 해요.","pron":"히 애스크스 퀘스천스 올 데이 롱."},
+{"en":"She loves drawing more than anything.","ko":"아이는 그림 그리는 걸 제일 좋아해요.","pron":"쉬 러브스 드로잉 모어 댄 애니씽."},
+{"en":"They grow up so fast.","ko":"아이들은 정말 빨리 자라요.","pron":"데이 그로우 업 쏘 패스트."},
+{"en":"I try to listen, not just teach.","ko":"가르치기만 하지 않고 들어 주려고 해요.","pron":"아이 트라이 투 리슨, 낫 저스트 티치."},
+{"en":"Weekends are for the kids now.","ko":"이제 주말은 아이들 시간이에요.","pron":"위켄즈 아 포 더 키즈 나우."},
+{"en":"He's a little shy with new people.","ko":"아들은 낯선 사람에게 조금 수줍어해요.","pron":"히즈 어 리틀 샤이 위드 뉴 피플."},
+{"en":"We read together before bed.","ko":"자기 전에 같이 책을 읽어요.","pron":"위 리드 투게더 비포 베드."},
+{"en":"She made this by herself.","ko":"이거 아이가 혼자 만든 거예요.","pron":"쉬 메이드 디스 바이 허셀프."},
+{"en":"Being a parent is harder than I thought.","ko":"부모 노릇은 생각보다 어려워요.","pron":"비잉 어 페어런트 이즈 하더 댄 아이 쏘트."}
+]}
+]
