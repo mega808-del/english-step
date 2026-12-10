@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""아이콘 교체 검증: manifest 아이콘 URL·서비스 워커 셸 캐시(v3)·favicon 로드
+"""아이콘 교체 검증: manifest 아이콘 URL·서비스 워커 셸 캐시(v5)·favicon 로드
 
   LD_LIBRARY_PATH=/workspace/.browserdeps/root/usr/lib/x86_64-linux-gnu python3 english-step/test/verify_icons.py
 """
@@ -32,11 +32,19 @@ async def main():
 
     manifest = json.load(open(os.path.join(ROOT, "manifest.webmanifest")))
     srcs = [i["src"] for i in manifest["icons"]]
-    check("manifest 아이콘 src에 캐시 버스터", all("v=3" in s for s in srcs), srcs)
+    check("manifest 아이콘 src에 캐시 버스터", all("v=5" in s for s in srcs), srcs)
     check("manifest maskable 항목 존재", any(i["purpose"] == "maskable" for i in manifest["icons"]))
 
     swsrc = open(os.path.join(ROOT, "sw.js")).read()
-    check("sw.js VERSION v3", "const VERSION = 'v3';" in swsrc)
+    check("sw.js VERSION v5", "const VERSION = 'v5';" in swsrc)
+
+    # 말풍선 아래에 '매일영어' 흰 글자가 실제로 그려졌는지 (글자 띠의 흰 픽셀)
+    import numpy as np
+    from PIL import Image
+    icon = Image.open(os.path.join(ROOT, "icons/icon-512.png")).convert("RGB")
+    band = np.asarray(icon.crop((90, 315, 420, 400)))
+    white = int((band.min(axis=2) > 235).sum())
+    check("icon-512 말풍선 아래 '매일영어' 글자 픽셀", white > 3000, white)
 
     async with async_playwright() as p:
         browser = await p.chromium.launch()
@@ -70,13 +78,13 @@ async def main():
                 return out;
             }"""
         )
-        shell = cached.get("shell-v3", [])
-        check("shell-v3 캐시 존재", "shell-v3" in cached, list(cached.keys()))
-        check("shell-v3에 /icons/icon-192.png?v=3", "/icons/icon-192.png?v=3" in shell, shell[:12])
-        check("shell-v3에 /icons/icon-512.png?v=3", "/icons/icon-512.png?v=3" in shell, shell[:12])
+        shell = cached.get("shell-v5", [])
+        check("shell-v5 캐시 존재", "shell-v5" in cached, list(cached.keys()))
+        check("shell-v5에 /icons/icon-192.png?v=5", "/icons/icon-192.png?v=5" in shell, shell[:12])
+        check("shell-v5에 /icons/icon-512.png?v=5", "/icons/icon-512.png?v=5" in shell, shell[:12])
 
         # 실제 로드 (HTTP 200 + 크기)
-        for path, want in (("icons/icon-192.png?v=3", 192), ("icons/icon-512.png?v=3", 512)):
+        for path, want in (("icons/icon-192.png?v=5", 192), ("icons/icon-512.png?v=5", 512)):
             url = base + path
             res = await ctx.request.get(url)
             body = await res.body()
@@ -89,7 +97,7 @@ async def main():
 
         # favicon 링크가 새 아이콘을 가리키는지
         href = await page.evaluate("document.querySelector('link[rel=icon]').getAttribute('href')")
-        check("head favicon href v=3", href == "icons/icon-192.png?v=3", href)
+        check("head favicon href v=5", href == "icons/icon-192.png?v=5", href)
 
         check("콘솔 오류 없음", not errors, errors[:3])
         await browser.close()
