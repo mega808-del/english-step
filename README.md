@@ -18,7 +18,7 @@
    - `한국어만 보고 말하기` — 영어가 흐려지고, 흐린 곳을 누르면 보입니다(먼저 들어 보는 건 문장을 누르면 됩니다).
    - `영어만 보고 말하기` — 한국어 뜻이 흐려집니다.
 4. 문장을 누르면 그 문장 구간만 재생됩니다. `★` 를 누르면 **별표 복습** 에 모입니다.
-5. `✅ 이 묶음 완료` 로 진도를 남기고 `다음 묶음 →` 로 이어 갑니다.
+5. `✅ 이 묶음 완료` 로 진도를 남기고 `다음 묶음 →` 로 이어 갑니다. 잘못 눌러 지나왔으면 `← 이전 묶음` 으로 되돌아갑니다(첫 묶음 기초 1 에서는 흐려집니다).
 6. `🔍 검색` 은 3,200문장 전체에서 영어·한국어·발음·주제·묶음 이름으로 찾습니다.
 7. ⚙ 설정에서 학습 기록(완료·별표)을 JSON 으로 백업/복원할 수 있습니다.
 
@@ -44,7 +44,7 @@ test/                            헤드리스 Chromium 검증 · 스크린샷 �
 python3 tools/build_data.py 1 2 3 4        # src/ + season1 → data/level1~4.json
 python3 tools/build_audio.py --level 2 --from 1 --to 80 --conc 8   # 음성 + cues
 python3 tools/verify_data.py               # 문장 수·중복·필드 검사
-LD_LIBRARY_PATH=... python3 test/run_checks.py   # 44개 UI/동작 검사
+LD_LIBRARY_PATH=... python3 test/run_checks.py   # 58개 UI/동작 검사
 ```
 
 개인정보는 어디에도 들어 있지 않습니다. 학습 기록은 브라우저 localStorage 에만 저장됩니다.

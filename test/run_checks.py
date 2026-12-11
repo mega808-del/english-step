@@ -288,7 +288,88 @@ async def main():
         await pg.wait_for_timeout(300)
         await pg.screenshot(path=SHOTS + "/english-step-study-360.png")
 
-        # 17. 1000x800
+        # 17. 이전 묶음 버튼 (다음 묶음을 잘못 눌렀을 때 되돌아가기)
+        base_label = await pg.inner_text("#studyLabel")
+        pv = await pg.evaluate("""() => { const b = document.getElementById('prevBtn');
+            return { t: b.textContent.trim(), dis: b.disabled }; }""")
+        check("T45 이전 묶음 버튼 표시 · 사용 가능", "이전" in pv["t"] and not pv["dis"], pv)
+
+        # 다음 ×2 → 이전 ×2 로 원래 묶음 복귀
+        await pg.click("#nextBtn"); await pg.wait_for_timeout(600)
+        await pg.click("#nextBtn"); await pg.wait_for_timeout(600)
+        after_two = await pg.inner_text("#studyLabel")
+        await pg.click("#prevBtn"); await pg.wait_for_timeout(600)
+        await pg.click("#prevBtn"); await pg.wait_for_timeout(600)
+        back_two = await pg.inner_text("#studyLabel")
+        check("T46 다음×2 뒤 이전×2 → 원래 묶음으로 복귀", after_two != base_label and back_two == base_label,
+              (base_label, after_two, back_two))
+
+        # 이전으로 돌아온 묶음의 제목·문장이 실제 그 묶음인지
+        theme_back = await pg.inner_text("#studyTheme")
+        first_sentence = (await pg.inner_text("#sentenceList .sentence:first-child .en")).strip()
+        lvl1 = await pg.evaluate("""async () => (await (await fetch('data/level1.json')).json()).sets""")
+        target = next((s for s in lvl1 if s["label"] == base_label), None)
+        check("T47 이전 이동 후 제목·문장이 그 묶음", target is not None and theme_back == target["theme"]
+              and first_sentence == target["items"][0]["en"].strip(), (theme_back, first_sentence[:40]))
+
+        # 첫 묶음(기초 1)에서는 이전 버튼 비활성
+        await pg.click("#backBtn"); await pg.wait_for_timeout(600)
+        await pg.click('.tab[data-tab="1"]'); await pg.wait_for_timeout(350)
+        await pg.click("#setList .set-card:first-child"); await pg.wait_for_timeout(800)
+        check("T48 첫 묶음 = 기초 1", (await pg.inner_text("#studyLabel")) == "기초 1")
+        pv1 = await pg.evaluate("""() => { const b = document.getElementById('prevBtn');
+            return { dis: b.disabled, op: getComputedStyle(b).opacity }; }""")
+        check("T49 기초 1에서 이전 버튼 비활성", pv1["dis"], pv1)
+        await pg.click("#prevBtn", force=True); await pg.wait_for_timeout(500)
+        check("T50 비활성 이전 버튼 눌러도 이동 없음", (await pg.inner_text("#studyLabel")) == "기초 1")
+
+        # 단계 경계: 기초 80 → 다음 → 기초확장 1 → 이전 → 기초 80
+        await pg.click("#backBtn"); await pg.wait_for_timeout(600)
+        await pg.click('.tab[data-tab="1"]'); await pg.wait_for_timeout(350)
+        await pg.click("#setList .set-card:nth-child(80)"); await pg.wait_for_timeout(900)
+        check("T51 기초 80 열림", (await pg.inner_text("#studyLabel")) == "기초 80")
+        await pg.click("#nextBtn"); await pg.wait_for_timeout(1000)
+        lab_next = await pg.inner_text("#studyLabel"); theme_next = await pg.inner_text("#studyTheme")
+        check("T52 단계 경계 다음 → 기초확장 1 · 은행에서", lab_next == "기초확장 1" and theme_next == "은행에서",
+              (lab_next, theme_next))
+        await pg.click("#prevBtn"); await pg.wait_for_timeout(1000)
+        check("T53 단계 경계 이전 → 기초 80 복귀", (await pg.inner_text("#studyLabel")) == "기초 80",
+              await pg.inner_text("#studyLabel"))
+
+        # 재생 중 이전 이동 → 오디오 정지
+        await pg.click("#playAllBtn"); await pg.wait_for_timeout(1300)
+        await pg.click("#prevBtn"); await pg.wait_for_timeout(900)
+        st_audio = await pg.evaluate("""() => { const a = document.getElementById('audio');
+            return { paused: a.paused, t: a.currentTime }; }""")
+        check("T54 이전 이동 시 오디오 정지", st_audio["paused"], st_audio)
+
+        # 마지막 묶음(고급 80)에서는 다음 버튼 비활성
+        await pg.click("#backBtn"); await pg.wait_for_timeout(600)
+        await pg.click('.tab[data-tab="4"]'); await pg.wait_for_timeout(400)
+        await pg.click("#setList .set-card:nth-child(80)"); await pg.wait_for_timeout(1000)
+        nx_dis = await pg.evaluate("() => document.getElementById('nextBtn').disabled")
+        check("T55 마지막 묶음(고급 80)에서 다음 버튼 비활성",
+              nx_dis and (await pg.inner_text("#studyLabel")) == "고급 80", nx_dis)
+
+        # 360 레이아웃: 이전·다음이 한 줄에 나란히, 잘림·넘침 없음
+        await pg.click("#backBtn"); await pg.wait_for_timeout(600)
+        await pg.click('.tab[data-tab="1"]'); await pg.wait_for_timeout(350)
+        await pg.click("#setList .set-card:nth-child(2)"); await pg.wait_for_timeout(900)
+        geo = await pg.evaluate("""() => {
+            const r = (id) => { const b = document.getElementById(id); const q = b.getBoundingClientRect();
+              return { x: q.x, y: q.y, w: q.width, h: q.height, over: b.scrollWidth - b.clientWidth }; };
+            return { p: r('prevBtn'), n: r('nextBtn'), d: r('doneBtn'),
+                     vw: innerWidth, sw: document.documentElement.scrollWidth }; }""")
+        p_, n_ = geo["p"], geo["n"]
+        check("T56 이전·다음 버튼 한 줄에 나란히", abs(p_["y"] - n_["y"]) < 1 and p_["x"] + p_["w"] <= n_["x"] + 1, geo)
+        check("T57 버튼이 화면 안 · 가로 넘침 없음",
+              p_["x"] >= 0 and n_["x"] + n_["w"] <= geo["vw"] + 0.5 and geo["sw"] <= geo["vw"] + 1, geo)
+        check("T58 버튼 글자 잘림 없음 · 높이 44px 이상",
+              p_["over"] <= 0 and n_["over"] <= 0 and p_["h"] >= 44 and n_["h"] >= 44, geo)
+        await pg.screenshot(path=SHOTS + "/english-step-prev-next-360.png")
+        await pg.locator(".study-bottom").screenshot(path="/workspace/browser/english-step-prev-next-bar.png")
+
+        # 18. 1000x800
         pg2 = await ctx.new_page()
         pg2.on("pageerror", lambda e: errors.append("wide:" + str(e)))
         pg2.on("console", lambda m: console_errors.append(m.text) if m.type == "error" else None)
@@ -303,7 +384,7 @@ async def main():
         await pg2.screenshot(path="/workspace/browser/english-step-study-1000.png")
         await pg2.close()
 
-        # 18. 서비스 워커 / 오프라인
+        # 19. 서비스 워커 / 오프라인
         await pg.wait_for_timeout(1200)
         sw_ready = await pg.evaluate("""async () => {
             if (!('serviceWorker' in navigator)) return 'no-sw';

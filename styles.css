@@ -173,7 +173,7 @@ button, input { font-family: inherit; font-size: 1rem; color: inherit; }
 .result-empty { padding: 1.4rem .3rem; font-size: 1rem; font-weight: 700; color: var(--ink-soft); }
 
 /* ---------- 학습 화면 ---------- */
-.study { padding-bottom: 6.4rem; }
+.study { padding-bottom: 9.6rem; }
 .study-top { display: flex; align-items: center; gap: .6rem; padding: .3rem 0 .7rem; }
 .back-btn {
   flex: 0 0 auto; border: 2px solid var(--line); background: var(--card);
@@ -217,7 +217,7 @@ button, input { font-family: inherit; font-size: 1rem; color: inherit; }
   cursor: pointer;
   /* 전체 듣기 자동 스크롤: 위 고정 상단바(약 65px)+여유, 아래 고정 버튼바(약 84px)+여유만큼 가리지 않게 */
   scroll-margin-top: 140px;
-  scroll-margin-bottom: 120px;
+  scroll-margin-bottom: 170px;
 }
 .sentence.is-active { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .sentence .sn {
@@ -247,16 +247,24 @@ button, input { font-family: inherit; font-size: 1rem; color: inherit; }
 
 .study-bottom {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 15;
-  display: flex; gap: .5rem; padding: .6rem .9rem calc(.6rem + env(safe-area-inset-bottom));
+  display: flex; flex-wrap: wrap; gap: .45rem;
+  padding: .55rem .9rem calc(.55rem + env(safe-area-inset-bottom));
   background: var(--card); border-top: 1px solid var(--line);
 }
 .study-bottom button {
-  flex: 1 1 0; border-radius: 13px; font-weight: 800; font-size: .98rem; padding: .9rem .4rem; cursor: pointer;
-  white-space: nowrap;
+  flex: 1 1 0; min-width: 0; min-height: 3rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 13px; font-weight: 800; font-size: 1rem; padding: .7rem .3rem; cursor: pointer;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.done-btn { border: 2px solid var(--accent); background: var(--card); color: var(--accent); }
+.study-bottom button:not(:disabled):active { transform: scale(.99); }
+.study-bottom button:disabled { opacity: .45; cursor: default; }
+.done-btn { flex: 1 1 100%; border: 2px solid var(--accent); background: var(--card); color: var(--accent); }
 .done-btn.is-done { background: var(--accent); color: var(--accent-ink); }
-.next-btn { border: 2px solid var(--line); background: var(--card); color: var(--ink); }
+.nav-row { flex: 1 1 100%; display: flex; gap: .5rem; min-width: 0; }
+.nav-row button { flex: 1 1 0; }
+.prev-btn { border: 2px solid var(--line); background: var(--card); color: var(--ink); }
+.next-btn { border: 2px solid var(--accent); background: var(--accent); color: var(--accent-ink); }
 
 /* ---------- 모달 ---------- */
 .modal { position: fixed; inset: 0; z-index: 40; background: rgba(10, 14, 8, .5); display: grid; align-items: end; }

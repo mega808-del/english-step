@@ -226,6 +226,7 @@
     el('studyDoneMark').hidden = !state.done[s.id];
     el('doneBtn').classList.toggle('is-done', !!state.done[s.id]);
     el('doneBtn').textContent = state.done[s.id] ? '✅ 완료됨' : '✅ 이 묶음 완료';
+    updateNavButtons();
 
     el('sentenceList').innerHTML = s.items.map((it, i) =>
       '<li class="sentence" data-idx="' + i + '">' +
@@ -242,6 +243,49 @@
     setPlaying(false);
     stopPlayback();
   }
+
+  /* ---------------- 묶음 이동 (이전 / 다음) ---------------- */
+  const pad2 = (n) => (n < 10 ? '0' + n : String(n));
+
+  /* 현재 묶음의 앞/뒤 묶음 id. 전체 순서(1단계 80 → 4단계 80)를 기준으로
+     단계 경계(L1-80 ↔ L2-01)도 넘어간다. allSets 가 있으면 그 순서를 그대로 쓴다. */
+  function neighborIds() {
+    if (!currentSet) return { prev: null, next: null };
+    if (allSets) {
+      const i = allSets.findIndex((x) => x.set.id === currentSet.id);
+      if (i >= 0) {
+        return {
+          prev: i > 0 ? allSets[i - 1].set.id : null,
+          next: i < allSets.length - 1 ? allSets[i + 1].set.id : null
+        };
+      }
+    }
+    const m = /^L(\d)-(\d+)$/.exec(currentSet.id);
+    if (!m) return { prev: null, next: null };
+    const lv = Number(m[1]), no = Number(m[2]);
+    return {
+      prev: no > 1 ? 'L' + lv + '-' + pad2(no - 1) : (lv > 1 ? 'L' + (lv - 1) + '-80' : null),
+      next: no < 80 ? 'L' + lv + '-' + pad2(no + 1) : (lv < 4 ? 'L' + (lv + 1) + '-01' : null)
+    };
+  }
+
+  function updateNavButtons() {
+    const nav = neighborIds();
+    const prev = el('prevBtn'), next = el('nextBtn');
+    if (prev) prev.disabled = !nav.prev;      // 첫 묶음(기초 1)에서는 누를 수 없음
+    if (next) next.disabled = !nav.next;      // 마지막 묶음(고급 80)에서는 누를 수 없음
+  }
+
+  /* 재생을 즉시 멈추고 다른 묶음으로 이동 (단계가 바뀌면 홈 탭도 그 단계로) */
+  function goToSet(id) {
+    if (!id) return;
+    if (isPlayingNow()) { stopPlayback(); setPlaying(false); }
+    const lv = Number(String(id).split('-')[0].slice(1));
+    if (lv !== currentLevel.level) tab = String(lv);
+    openSet(id);
+  }
+
+  function isPlayingNow() { return playing || !audio.paused; }
 
   async function openSet(setId, opts) {
     opts = opts || {};
@@ -435,12 +479,18 @@
 
   el('nextBtn').addEventListener('click', async () => {
     if (!currentSet) return;
-    const order = await buildAllSets();
-    const i = order.findIndex((x) => x.set.id === currentSet.id);
-    const nx = order[i + 1];
-    if (!nx) { toast('마지막 묶음이에요!'); return; }
-    if (nx.level.level !== currentLevel.level) tab = String(nx.level.level);
-    openSet(nx.set.id);
+    await buildAllSets();
+    const id = neighborIds().next;
+    if (!id) { toast('마지막 묶음이에요!'); return; }
+    goToSet(id);
+  });
+
+  el('prevBtn').addEventListener('click', async () => {
+    if (!currentSet) return;
+    await buildAllSets();
+    const id = neighborIds().prev;
+    if (!id) { toast('첫 번째 묶음이에요!'); return; }
+    goToSet(id);
   });
 
   el('backBtn').addEventListener('click', () => {
