@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>매일영어 연습 — 새 주소로 이동 중</title>
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=https://cozypick-english-step.pages.dev/">
+<style>
+  html,body{margin:0;height:100%}
+  body{background:#0f172a;color:#e8eef8;font-family:system-ui,-apple-system,"Malgun Gothic","Noto Sans KR",sans-serif;
+       display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center;line-height:1.65}
+  .card{max-width:420px;width:100%;background:linear-gradient(180deg,#1e2c46,#111a2c);border:1px solid rgba(148,163,184,.22);
+         border-radius:20px;padding:28px 22px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+  h1{margin:0 0 10px;font-size:22px;letter-spacing:-.02em}
+  p{margin:0 0 14px;font-size:15px;color:#b9c7dd}
+  .go{display:block;margin:18px 0 14px;padding:15px 18px;border-radius:14px;background:#3b82f6;color:#fff;
+       font-size:17px;font-weight:700;text-decoration:none;box-shadow:0 6px 16px rgba(59,130,246,.35)}
+  .note{margin:0;font-size:13.5px;color:#93a4c0;background:rgba(148,163,184,.10);border-radius:12px;padding:12px 14px}
+  .url{word-break:break-all;font-size:13px;color:#7fb3ff}
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>매일영어 연습</h1>
+    <p>이 앱은 새 주소로 옮겼어요.<br>잠시 후 자동으로 이동합니다.</p>
+    <a class="go" id="go" href="https://cozypick-english-step.pages.dev/">새 주소로 바로 열기</a>
+    <p class="url">https://cozypick-english-step.pages.dev/</p>
+    <p class="note">기존 링크로 홈 화면에 설치하신 분은<br>새 주소에서 <b>'홈 화면에 추가'</b>를 다시 눌러 주세요.</p>
+  </main>
+<script>
+(function () {
+  var BASE = 'https://cozypick-english-step.pages.dev/';
+  var PREFIX = '/english-step/';
+  var rest = location.pathname.indexOf(PREFIX) === 0 ? location.pathname.slice(PREFIX.length) : '';
+  if (rest === 'index.html' || rest === '') rest = '';
+  var target = BASE + rest + location.search + location.hash;
+  var go = document.getElementById('go');
+  if (go) go.href = target;
+  window.location.replace(target);
+})();
+</script>
+</body>
+</html>
